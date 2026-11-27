@@ -1,0 +1,59 @@
+Status Animations
+
+Frostbite
+Drowzy
+Curse
+Leech Seed
+Nightmare
+Salt Cure
+
+Trapping/Binding Animations
+
+Clamp
+Fire Spin
+G-Max Centiferno
+G-Max Sandblast
+Infestation
+Magma Storm
+Snap Trap 
+Thunder Cage 
+Whirlpool
+Wrap
+
+Weather Animations
+
+Snow
+Fog
+Extreme Sunlight (Desolate Land Ability)
+Heavy Rain (Primordial Sea Ability)
+Strong Winds (Delta Stream Ability)
+Shadowy Aura (Shadow Sky)
+
+Ability Effect Animations
+
+Disguise
+Run Away
+
+Common Animations
+
+Fluffy Tail
+Poké Doll
+Poké Toy
+Smoke Ball
+
+Attack State Animations 
+
+Bide
+Phantom Force
+Shadow Force
+Ingrain
+Thrash
+Petal Dance
+Outrage
+Raging Fury
+Fly 
+Bounce 
+Dive 
+Dig 
+Uproar
+Future Sight 
