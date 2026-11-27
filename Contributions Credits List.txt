@@ -1,0 +1,133 @@
+Hazy Crazy (Resource Director/Contributor)
+
+Hazy Crazy's Move Animations List
+
+1 Karate Chop 	(Attack Animation)
+2 Headbutt		(Attack Animation)
+3 Peck 			(Attack Animation)
+4 Memento 		(Attack Animation)
+5 Slack Off 	(Attack Animation)
+6 Crush Claw	(Attack Animation)
+7 Scary Face	(Attack Animation)
+
+Pending... (Resource Role/Contributor)
+
+Pending...'s Move Animations List 
+
+Maruno (V22 Pokemon Essentials Developer)
+
+Maruno's Move Animations List 
+
+1 Struggle
+2 Bug Bite
+3 Bug Buzz
+4 Pin Missile
+5 Quiver Dance
+6 Struggle Bug 
+7 Twineedle
+8 Attract (Status Animation)
+9 Bind (Trapping Animation)
+10 Burn (Status Animation)
+11 Confusion (Status Animation)
+12 Frozen (Status Animation)
+13 Hail (Weather Animation)
+14 Health Up (Recovery Animation)
+15 Held Item (Item Proc Animation)
+16 Level Up (Common Animation)
+17 Paralysis (Status Animation)
+18 Parental Bond (Ability Effect Animation)
+19 Poison (Status Animation)
+20 Rain (Weather Animation)
+21 Sandstorm (Weather Animation)
+22 Sand Tomb (Trapping Animation)
+23 Shiny (Common Animation)
+24 Sleep (Status Animation)
+25 Stat Down (Stat Changes Animation)
+26 Stat Up (Stat Changes Animation)
+27 Sun (Weather Animation)
+28 Super Shiny (Common Animation)
+29 Use Item From Bag (Common Animation)
+30 Bite 
+31 Dark Pulse
+32 Hone Claws
+33 Knock Off 
+34 Dragon Claw 
+35 Dragon Dance 
+36 Dragon Rage
+37 Charge 
+38 Thunder Punch 
+39 Thunder Shock 
+40 Thunder Wave 
+41 Dazzling Gleam 
+42 Fairy Wind 
+43 Moonlight 
+44 Aura Sphere
+45 Bulk Up 
+46 Double Kick 
+47 Mach Punch 
+48 Ember 
+49 Fire Punch 
+50 Incinerate
+51 Sunny Day 
+52 Air Cutter 
+53 Gust 
+54 Roost 
+55 Wing Attack 
+56 Astonish 
+57 Grudge
+58 Shadow Ball 
+59 Cotton Guard 
+60 Razor Leaf 
+61 Vine Whip
+62 Mud Sport 
+63 Mud Slap 
+64 Sand Tomb 
+65 Spikes 
+66 Hail 
+67 Ice Beam 
+68 Ice Punch 
+69 Icy Wind 
+70 Mist
+71 Attract 
+72 Bind 
+73 Defense Curl 
+74 Fake Out 
+75 Follow Me 
+76 Fury Swipes 
+77 Growl 
+78 Growth 
+79 Harden 
+80 Leer 
+81 Pound 
+82 Protect 
+83 Quick Attack 
+84 Scratch 
+85 Sonic Boom 
+86 Substitute
+87 Swift 
+88 Tackle 
+89 Tail Whip 
+90 Work Up 
+91 Acid Armor 
+92 Poison Sting 
+93 Sludge 
+94 Toxic Spikes 
+95 Venoshock
+96 Calm Mind 
+97 Confusion 
+98 Hypnosis 
+99 Psybeam 
+100 Zen Headbutt 
+101 Power Gem 
+102 Rock Polish 
+103 Rock Slide 
+104 Rock Throw 
+105 Sandstorm 
+106 Iron Defense 
+107 Iron Head 
+108 Mirror Shot
+109 Aqua Ring 
+110 Bubble 
+111 Crabhammer 
+112 Rain Dance 
+113 Water Gun
