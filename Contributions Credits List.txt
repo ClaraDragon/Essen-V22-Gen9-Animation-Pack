@@ -9,6 +9,7 @@ Hazy Crazy's Move Animations List
 5 Slack Off 	(Attack Animation)
 6 Crush Claw	(Attack Animation)
 7 Scary Face	(Attack Animation)
+8 Foresight		(Attack Animation)
 
 Pending... (Resource Role/Contributor)
 
