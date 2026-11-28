@@ -10,6 +10,7 @@ Hazy Crazy's Move Animations List
 6 Crush Claw				(Attack Move)
 7 Scary Face				(Status Move)
 8 Foresight					(Status Move)
+9 Double Slap 				(Attack Move)
 
 Pending... (Resource Role/Contributor)
 
