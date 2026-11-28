@@ -22,7 +22,6 @@ Silver Wind
 Skitter Smack 
 Spider Web 
 String Shot 
-Tail Glow 
 U-Turn 
 X-Scissor
 
@@ -856,3 +855,59 @@ Waterfall
 Wave Crash
 Whirlpool
 Withdraw
+
+Canon G-Max Moves
+
+G-Max Wildfire 	
+G-Max Befuddle
+G-Max Volt Crash 	
+G-Max Gold Rush	
+G-Max Chi Strike
+G-Max Terror 	
+G-Max Resonance
+G-Max Cuddle
+G-Max Replenish
+G-Max Malodor
+G-Max Stonesurge
+G-Max Wind Rage
+G-Max Stun Shock
+G-Max Finale
+G-Max Depletion
+G-Max Gravitas
+G-Max Volcalith
+G-Max Sandblast
+G-Max Snooze
+G-Max Tartness
+G-Max Sweetness
+G-Max Smite
+G-Max Steelsurge
+G-Max Meltdown
+G-Max Foam Burst
+G-Max Centiferno
+G-Max Vine Lash
+G-Max Cannonade
+G-Max Drum Solo
+G-Max Fireball
+G-Max Hydrosnipe
+G-Max One Blow
+G-Max Rapid Flow
+
+Canon Shadow Moves
+
+Shadow Blitz 	
+Shadow Rush 	
+Shadow Break 	
+Shadow Wave 	
+Shadow Rave 	
+Shadow Storm 	
+Shadow Fire 	
+Shadow Bolt 	
+Shadow Chill 	
+Shadow Blast 	
+Shadow Sky 		
+Shadow Hold 	
+Shadow Mist 	
+Shadow Panic 	
+Shadow Down 	
+Shadow Shed 	
+Shadow Half
