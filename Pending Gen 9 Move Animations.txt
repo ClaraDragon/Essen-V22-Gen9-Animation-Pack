@@ -488,7 +488,6 @@ Copycat
 Court Change
 Covet
 Crush Grip
-Cut
 Disable
 Dizzy Punch
 Doodle
@@ -838,7 +837,6 @@ Soak
 Sparkling Aria
 Splishy Splash
 Steam Eruption
-Surf
 Surging Strikes
 Triple Dive
 Water Pledge

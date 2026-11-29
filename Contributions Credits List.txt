@@ -17,6 +17,8 @@ Hazy Crazy's Move Animations List
 13 First Impression			(Attack Move)
 14 Fury Cutter 				(Attack Move)
 15 Pounce					(Attack Move)
+16 Cut 						(Attack Move)
+17 Surf 					(Attack Move)
 
 Pending... (Resource Role/Contributor)
 
