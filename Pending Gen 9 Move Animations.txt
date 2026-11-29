@@ -2,12 +2,9 @@ Canon Bug Type Moves
 
 Attack Order
 Defend Order 
-Fell Stinger
-First Impression
 Fury Cutter
 Heal Order 
 Infestation
-Leech Life 
 Lunge
 Max Flutterfly
 Megahorn

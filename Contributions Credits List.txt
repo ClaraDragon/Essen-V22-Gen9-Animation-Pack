@@ -12,6 +12,9 @@ Hazy Crazy's Move Animations List
 8 Foresight					(Status Move)
 9 Double Slap 				(Attack Move)
 10 Tail Glow				(Status Move)
+11 Leech Life 				(Attack Move)
+12 Fell Stinger				(Attack Move)
+13 First Impression			(Attack Move)
 
 Pending... (Resource Role/Contributor)
 
