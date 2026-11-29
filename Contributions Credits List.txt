@@ -16,6 +16,7 @@ Hazy Crazy's Move Animations List
 12 Fell Stinger				(Attack Move)
 13 First Impression			(Attack Move)
 14 Fury Cutter 				(Attack Move)
+15 Pounce					(Attack Move)
 
 Pending... (Resource Role/Contributor)
 
