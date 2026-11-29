@@ -15,6 +15,7 @@ Hazy Crazy's Move Animations List
 11 Leech Life 				(Attack Move)
 12 Fell Stinger				(Attack Move)
 13 First Impression			(Attack Move)
+14 Fury Cutter 				(Attack Move)
 
 Pending... (Resource Role/Contributor)
 

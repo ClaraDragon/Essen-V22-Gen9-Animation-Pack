@@ -2,7 +2,6 @@ Canon Bug Type Moves
 
 Attack Order
 Defend Order 
-Fury Cutter
 Heal Order 
 Infestation
 Lunge
