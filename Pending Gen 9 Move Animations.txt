@@ -508,7 +508,6 @@ False Swipe
 Feint
 Fillet Away
 Flail
-Flash
 Focus Energy
 Frustration
 Fury Attack
@@ -601,7 +600,6 @@ Splash
 Spotlight
 Stockpile
 Stomp
-Strength
 Stuff Cheeks
 Super Fang
 Supersonic

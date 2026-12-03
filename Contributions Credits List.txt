@@ -20,6 +20,8 @@ Hazy Crazy's Move Animations List
 16 Cut 						(Attack Move)
 17 Surf 					(Attack Move)
 18 Muddy Water 				(Attack Move)
+19 Flash					(Status Move)
+20 Strength					(Attack Move)
 
 Pending... (Resource Role/Contributor)
 
