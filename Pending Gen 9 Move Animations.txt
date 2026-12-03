@@ -219,7 +219,6 @@ Power-Up Punch
 Quick Guard
 Revenge
 Reversal
-Rock Smash
 Rolling Kick
 Sacred Sword
 Secret Sword
@@ -258,7 +257,6 @@ Fire Spin
 Flame Burst
 Flame Charge
 Flame Wheel
-Flamethrower
 Flare Blitz
 Fusion Flare
 Heat Crash

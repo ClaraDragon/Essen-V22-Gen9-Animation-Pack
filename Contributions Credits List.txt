@@ -22,6 +22,12 @@ Hazy Crazy's Move Animations List
 18 Muddy Water 				(Attack Move)
 19 Flash					(Status Move)
 20 Strength					(Attack Move)
+21 Rock Smash				(Attack Move)
+
+Clara's Move Animations List 
+
+1 Mega Evolution			(Battle Mechanic Animation)
+2 Flamethrower				(Attack Move)
 
 Pending... (Resource Role/Contributor)
 
