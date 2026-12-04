@@ -1,0 +1,2 @@
+Name         = Scripts for Gen9-Animation-Pack
+Version      = 1.0
