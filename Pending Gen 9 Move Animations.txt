@@ -343,7 +343,6 @@ Trick-or-Treat
 
 Canon Grass Type Moves 
 
-Absorb
 Apple Acid
 Aromatherapy
 Bloom Doom
@@ -356,7 +355,6 @@ Energy Ball
 Flower Trick
 Forest's Curse
 Frenzy Plant
-Giga Drain
 Grass Knot
 Grass Pledge
 Grass Whistle
@@ -376,7 +374,6 @@ Leech Seed
 Magical Leaf
 Matcha Gotcha
 Max Overgrowth
-Mega Drain
 Needle Arm
 Petal Blizzard
 Petal Dance
@@ -404,11 +401,9 @@ Canon Ground Type Moves
 Bone Club
 Bone Rush
 Bonemerang
-Bulldoze
 Dig
 Drill Run
 Earth Power
-Earthquake
 Fissure
 Headlong Rush
 High Horsepower
@@ -839,7 +834,6 @@ Water Pulse
 Water Shuriken
 Water Sport
 Water Spout
-Waterfall
 Wave Crash
 Whirlpool
 Withdraw

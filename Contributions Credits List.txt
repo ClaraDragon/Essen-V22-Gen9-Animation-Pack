@@ -28,6 +28,12 @@ Clara's Move Animations List
 
 1 Mega Evolution			(Battle Mechanic Animation)
 2 Flamethrower				(Attack Move)
+3 Absorb              (Attack Move)
+4 Mega Drain          (Attack Move)
+5 Giga Drain          (Attack Move)
+6 Earthquake          (Attack Move)
+7 Bulldoze            (Attack Move)
+8 Waterfall           (Attack Move)
 
 Pending... (Resource Role/Contributor)
 
