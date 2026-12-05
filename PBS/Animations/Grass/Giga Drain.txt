@@ -1,7 +1,7 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [Move,GIGADRAIN]
-Name = V22 Animation Pack
+Name = Essentials
 HidesDataBoxes = true
 Credit = Clara
 <User>
@@ -167,7 +167,7 @@ Credit = Clara
     Play = 37,Common/HealthUp
 #-------------------------------
 [OppMove,GIGADRAIN]
-Name = V22 Animation Pack
+Name = Essentials
 HidesDataBoxes = true
 Credit = Clara
 <User>
