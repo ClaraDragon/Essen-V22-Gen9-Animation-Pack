@@ -1,8 +1,8 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [Move,KARATECHOP]
-Name = Essentials
-Credit = Anon
+Name = V22 Animation Pack
+Credit = Hazy Crazy
 <User>
 <Target>
     FoeInvertX = true

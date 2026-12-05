@@ -1,8 +1,8 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [Move,HEADBUTT]
-Name = Essentials
-Credit = Anon
+Name = V22 Animation Pack
+Credit = Hazy Crazy
 <User>
     FoeInvertX = true
     FoeInvertY = true

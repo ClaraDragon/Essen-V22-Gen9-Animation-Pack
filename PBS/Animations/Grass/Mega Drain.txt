@@ -1,7 +1,7 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [Move,MEGADRAIN]
-Name = Essentials
+Name = V22 Animation Pack
 HidesDataBoxes = true
 Credit = Clara
 <User>
@@ -177,8 +177,8 @@ Credit = Clara
     Play = 5,Grass/MegaDrain
     Play = 37,Common/HealthUp
 #-------------------------------
-[Move,MEGADRAIN]
-Name = [Foe] Essentials
+[OppMove,MEGADRAIN]
+Name = V22 Animation Pack
 HidesDataBoxes = true
 Credit = Clara
 <User>

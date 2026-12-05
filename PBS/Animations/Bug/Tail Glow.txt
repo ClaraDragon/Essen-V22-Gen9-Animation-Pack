@@ -1,7 +1,7 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [Move,TAILGLOW]
-Name = Essentials
+Name = V22 Animtation Pack
 NoTarget = true
 HidesDataBoxes = true
 Credit = Hazy Crazy
@@ -77,7 +77,7 @@ Credit = Hazy Crazy
     Play = 6,Bug/Tail Glow
 #-------------------------------
 [OppMove,TAILGLOW]
-Name = Essentials
+Name = V22 Animation Pack
 NoTarget = true
 HidesDataBoxes = true
 Credit = Hazy Crazy

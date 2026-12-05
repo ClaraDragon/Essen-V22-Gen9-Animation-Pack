@@ -1,7 +1,7 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [Move,FLAMETHROWER]
-Name = Essentials
+Name = V22 Animation Pack
 HidesDataBoxes = true
 Credit = Dawn Bronze, Maruno
 <User>
@@ -113,7 +113,7 @@ Credit = Dawn Bronze, Maruno
     Play = 0,Fire/Flamethrower,90
 #-------------------------------
 [OppMove,FLAMETHROWER]
-Name = Essentials
+Name = V22 Animation Pack
 HidesDataBoxes = true
 Credit = Dawn Bronze, Maruno
 <User>

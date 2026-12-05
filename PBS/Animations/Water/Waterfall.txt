@@ -1,7 +1,7 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [Move,WATERFALL]
-Name = Waterfall
+Name = V22 Animation Pack
 HidesDataBoxes = true
 Credit = Clara
 <User>
@@ -19,6 +19,7 @@ Credit = Clara
     InitialAngle = None
     Emitter = Straight
     EmitterRate = 10
+    SetZ = 10,0
     SetZoomX = 10,40
     SetZoomY = 10,40
     SetVisible = 10,true

@@ -1,7 +1,7 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [Move,MUDDYWATER]
-Name = Essentials
+Name = V22 Animation Pack
 HidesDataBoxes = true
 Credit = Hazy Crazy
 <User>
@@ -163,7 +163,7 @@ Credit = Hazy Crazy
     Play = 0,Water/Surf
 #-------------------------------
 [OppMove,MUDDYWATER]
-Name = Essentials
+Name = V22 Animation Pack
 HidesDataBoxes = true
 Credit = Hazy Crazy
 <User>

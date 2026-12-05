@@ -1,7 +1,7 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [Move,FIRSTIMPRESSION]
-Name = Essentials
+Name = V22 Animation Pack
 HidesDataBoxes = true
 Credit = Hazy Crazy
 <User>
@@ -113,7 +113,7 @@ Credit = Hazy Crazy
     Play = 1,Bug/First Impression
 #-------------------------------
 [OppMove,FIRSTIMPRESSION]
-Name = Essentials
+Name = V22 Animation Pack
 HidesDataBoxes = true
 Credit = Hazy Crazy
 <User>

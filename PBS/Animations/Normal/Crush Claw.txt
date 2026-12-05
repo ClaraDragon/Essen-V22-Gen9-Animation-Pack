@@ -1,9 +1,9 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [Move,CRUSHCLAW]
-Name = Essentials
+Name = V22 Animation Pack
 HidesDataBoxes = true
-Credit = Maruno
+Credit = Hazy Crazy
 <User>
     FoeInvertX = true
     MoveX = 0,1,48
