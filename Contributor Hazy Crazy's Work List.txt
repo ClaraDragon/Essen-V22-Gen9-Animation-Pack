@@ -28,3 +28,4 @@ Hazy Crazy's Move Animations List
 24 Soft-Boiled				(Status Move)
 25 Acrobatics				(Attack Move)
 26 Shadow Claw 				(Attack Move)
+27 Glare					(Status Move)
