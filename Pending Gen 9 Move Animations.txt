@@ -403,7 +403,6 @@ Bonemerang
 Dig
 Drill Run
 Earth Power
-Earthquake
 Fissure
 Headlong Rush
 High Horsepower
