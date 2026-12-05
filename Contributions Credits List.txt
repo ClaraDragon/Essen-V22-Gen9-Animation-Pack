@@ -39,9 +39,14 @@ Clara's Move Animations List (Resource Contributor/Essen V22 Animation Pack Plug
 5 Mega Drain				(Attack Move)
 6 Giga Drain				(Attack Move)
 7 Bulldoze					(Attack Move)
-8 Waterfall 				(Attack Move)
-9 Earthquake				(Attack Move)
-10 Snowscape				(Weather Condition)
+8 Earthquake				(Attack Move)
+9 Snowscape					(Status Move)
+10 Water Pulse				(Attack Move)
+11 Aqua Tail 				(Attack Move)
+12 Extreme Speed			(Attack Move)
+13 Trailblaze				(Attack Move)
+14 Tailwind					(Status Move)
+15 Extrasensory				(Attack Move)
 
 Pending... (Resource Role/Contributor)
 

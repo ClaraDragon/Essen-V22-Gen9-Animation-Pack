@@ -304,7 +304,6 @@ Pluck
 Sky Attack
 Sky Drop
 Supersonic Skystrike
-Tailwind
 
 Canon Ghost Type Moves
 
@@ -388,7 +387,6 @@ Strength Sap
 Stun Spore
 Synthesis
 Syrup Bomb
-Trailblaze
 Trop Kick
 Wood Hammer
 Worry Seed
@@ -446,7 +444,6 @@ Max Hailstorm
 Mountain Gale
 Powder Snow
 Sheer Cold
-Snowscape
 Subzero Slammer
 Triple Axel
 
@@ -492,7 +489,6 @@ Endure
 Entrainment
 Explosion
 Extreme Evoboost
-Extreme Speed
 Facade
 False Swipe
 Feint
@@ -664,7 +660,6 @@ Dream Eater
 Eerie Spell
 Esper Wing
 Expanding Force
-Extrasensory
 Freezing Glare
 Future Sight
 Genesis Supernova
@@ -794,7 +789,6 @@ Canon Water Type Moves
 Aqua Cutter
 Aqua Jet
 Aqua Step
-Aqua Tail
 Bouncy Bubble
 Brine
 Bubble Beam
@@ -824,7 +818,6 @@ Steam Eruption
 Surging Strikes
 Triple Dive
 Water Pledge
-Water Pulse
 Water Shuriken
 Water Sport
 Water Spout
