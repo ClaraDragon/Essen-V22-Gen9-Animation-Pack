@@ -1,7 +1,7 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [Move,FLASH]
-Name = Essentials
+Name = V22 Animation Pack
 Credit = Hazy Crazy
 <User>
     SetColor = 0,00000000

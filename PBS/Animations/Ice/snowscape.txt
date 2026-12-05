@@ -1,21 +1,23 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [Move,SNOWSCAPE]
-Name = Essentials
+Name = V22 Animation Pack
 NoUser = true
 NoTarget = true
 HidesDataBoxes = true
 Credit = Maruno
-<Black>
+<White>
     Focus = Background
-    Graphic = Screens/black
+    Graphic = Screens/white
     SetOpacity = 0,0
-    MoveOpacity = 0,7,192
+    SetColor = 0,FFFFFF00
+    MoveOpacity = 0,7,155
+    MoveColor = 0,7,7D7D7D7D
     MoveOpacity = 42,6,0
     SetVisible = 48,false
 <Hail large emitter>
     Focus = Foreground
-    Graphic = ice 1
+    Graphic = shine 2
     RandomAngleRange = 180
     RandomInvertAngle = true
     RandomInvertFlip = true
@@ -40,7 +42,7 @@ Credit = Maruno
     SetEmitZoomRange = 7,20
 <Hail medium emitter 1>
     Focus = Midground
-    Graphic = ice 1
+    Graphic = shine 2
     RandomAngleRange = 180
     RandomInvertAngle = true
     RandomInvertFlip = true
@@ -65,7 +67,7 @@ Credit = Maruno
     SetEmitZoomRange = 12,10
 <Hail medium emitter 2>
     Focus = Background
-    Graphic = ice 1
+    Graphic = shine 2
     RandomAngleRange = 180
     RandomInvertAngle = true
     RandomInvertFlip = true
@@ -92,7 +94,7 @@ Credit = Maruno
     Focus = Background
     Graphic = shine 1
     Emitter = Straight
-    EmitterRate = 10
+    EmitterRate = 40
     SetZoomX = 12,60
     SetZoomY = 12,60
     SetOpacity = 12,160
@@ -132,12 +134,4 @@ Credit = Maruno
     SetEmitDirection = 12,275
     SetEmitZoomRange = 12,10
 <SE>
-    Play = 7,Ice/Hail 1,80
-    Play = 10,Ice/Hail 1,80
-    Play = 13,Ice/Hail 1,80
-    Play = 16,Ice/Hail 1,80
-    Play = 19,Ice/Hail 1,80
-    Play = 22,Ice/Hail 1,80
-    Play = 25,Ice/Hail 1,80
-    Play = 28,Ice/Hail 1,80
-    Play = 31,Common/Frozen,80
+    Play = 7,Ice/Snowscape

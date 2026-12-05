@@ -1,7 +1,7 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [Move,FORESIGHT]
-Name = Essentials
+Name = V22 Animation Pack
 Credit = Hazy Crazy
 <User>
 <Magnifying Glass>
@@ -28,7 +28,7 @@ Credit = Hazy Crazy
     Play = 0,Normal/Foresight
 #-------------------------------
 [OppMove,FORESIGHT]
-Name = Essentials
+Name = V22 Animation Pack
 Credit = Hazy Crazy
 <User>
 <Magnifying Glass>

@@ -1,7 +1,7 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [Move,DOUBLESLAP]
-Name = Essentials
+Name = V22 Animation Pack
 NoUser = true
 Credit = Hazy Crazy
 <Target>

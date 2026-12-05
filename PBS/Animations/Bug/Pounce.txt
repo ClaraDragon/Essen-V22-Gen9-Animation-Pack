@@ -1,7 +1,7 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [Move,POUNCE]
-Name = Essentials
+Name = V22 Animation Pack
 Credit = Hazy Crazy
 <User>
     SetX = 0,0
@@ -90,7 +90,7 @@ Credit = Hazy Crazy
     Play = 0,Bug/Pounce
 #-------------------------------
 [OppMove,POUNCE]
-Name = Essentials
+Name = V22 Animation Pack
 Credit = Hazy Crazy
 <User>
     SetX = 0,0
