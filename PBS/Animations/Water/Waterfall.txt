@@ -1,7 +1,7 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [Move,WATERFALL]
-Name = Waterfall
+Name = Essentials
 HidesDataBoxes = true
 Credit = Clara
 <User>
