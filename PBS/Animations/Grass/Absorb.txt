@@ -177,7 +177,7 @@ Credit = Clara
     Play = 33,Common/HealthUp
 #-------------------------------
 [OppMove,ABSORB]
-Name = [Foe] Essentials
+Name = Essentials
 HidesDataBoxes = true
 Credit = Clara
 <User>
