@@ -23,11 +23,20 @@ Hazy Crazy's Move Animations List
 19 Flash					(Status Move)
 20 Strength					(Attack Move)
 21 Rock Smash				(Attack Move)
+22 Teleport					(Status Move)
+23 Fly						(Charging Attack Phase Move)
+24 Soft-Boiled				(Status Move)
 
-Clara's Move Animations List 
+Clara's Move Animations List (Resource Contributor)
 
 1 Mega Evolution			(Battle Mechanic Animation)
 2 Flamethrower				(Attack Move)
+3 Waterfall					(Attack Move)
+4 Absorb					(Attack Move)
+5 Mega Drain				(Attack Move)
+6 Giga Drain				(Attack Move)
+7 Bulldoze					(Attack Move)
+8 Waterfall 				(Attack Move)
 
 Pending... (Resource Role/Contributor)
 
