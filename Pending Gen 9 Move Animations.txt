@@ -282,7 +282,6 @@ Will-O-Wisp
 
 Canon Flying Type Moves 
 
-Acrobatics
 Aerial Ace 
 Aeroblast
 Air Slash
