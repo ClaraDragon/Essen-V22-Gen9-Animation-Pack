@@ -8,7 +8,8 @@ AnimationPlayer::UPDATE_ANIMATION_SCRIPTS.add("earthquake") do |player, time|
     orig = {}
     (EQ_BASES + EQ_BGS).each do |name|
       s = player.sprites[name]
-      orig[name] = [s.x, s.y, s.ox] if s
+      next if !s
+      orig[name] = EQ_BGS.include?(name) ? [nil, nil, s.ox] : [s.x, s.y, nil]
     end
     player.instance_variable_set(:@eq_orig, orig)
   end
@@ -22,7 +23,6 @@ AnimationPlayer::UPDATE_ANIMATION_SCRIPTS.add("earthquake") do |player, time|
     s = player.sprites[name]
     next if !s || !orig[name]
     s.x = orig[name][0] + sign * (6 * fade).round
-    #s.y = orig[name][1] - sign * (6 * fade).round
   end
 
   EQ_BGS.each do |name|
@@ -48,13 +48,15 @@ AnimationPlayer::END_ANIMATION_SCRIPTS.add("earthquake") do |player|
   end
   player.instance_variable_set(:@eq_orig, nil)
 end
+
 # ===== Bulldoze/Terratemblor (Scripts = bulldoze) =====
 AnimationPlayer::UPDATE_ANIMATION_SCRIPTS.add("bulldoze") do |player, time|
   if !player.instance_variable_get(:@eq_orig)
     orig = {}
     (EQ_BASES + EQ_BGS).each do |name|
       s = player.sprites[name]
-      orig[name] = [s.x, s.y, s.oy] if s
+      next if !s
+      orig[name] = EQ_BGS.include?(name) ? [nil, nil, s.oy] : [s.x, s.y, nil]
     end
     player.instance_variable_set(:@eq_orig, orig)
   end
@@ -67,7 +69,6 @@ AnimationPlayer::UPDATE_ANIMATION_SCRIPTS.add("bulldoze") do |player, time|
   EQ_BASES.each do |name|
     s = player.sprites[name]
     next if !s || !orig[name]
-    #s.x = orig[name][0] + sign * (6 * fade).round
     s.y = orig[name][1] - sign * (6 * fade).round
   end
 

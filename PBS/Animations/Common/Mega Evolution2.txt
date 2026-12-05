@@ -3,7 +3,7 @@
 [Common,MegaEvolution2]
 Name = V22 Animation Pack
 NoTarget = true
-Credit = Clara
+Credit = Anon
 <User>
     SetX = 5,8
     MoveX = 5,3,-8
