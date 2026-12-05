@@ -1,7 +1,7 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
-[Move,FLY]
-Name = Fly 1
+[Move,FLY,1]
+Name = Essentials Charging
 HidesDataBoxes = true
 Credit = Hazy Crazy
 <User>
@@ -52,4 +52,4 @@ Credit = Hazy Crazy
     SetY = 24,0
     MoveY = 24,3,-400
 <SE>
-    Play = 5,Flying/Fly 1
+    Play = 5,Flying/Fly Charging

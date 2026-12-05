@@ -2,6 +2,7 @@
 #-------------------------------
 [Move,SANDTOMB]
 Name = Essentials
+NoUser = true
 HidesDataBoxes = true
 Credit = Maruno
 <Target>

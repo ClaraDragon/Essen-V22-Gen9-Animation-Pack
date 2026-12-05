@@ -1,7 +1,7 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [Move,FLY]
-Name = Fly 2
+Name = Essentials Damaging
 HidesDataBoxes = true
 Credit = Hazy Crazy
 <User>
@@ -82,4 +82,4 @@ Credit = Hazy Crazy
     SetEmitDirectionRange = 17,120
     SetEmitGravity = 17,500
 <SE>
-    Play = 5,Flying/Fly 2
+    Play = 5,Flying/Fly Damaging
