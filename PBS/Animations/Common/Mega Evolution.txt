@@ -82,12 +82,13 @@ Credit = Clara
 <BG>
     Focus = Background
     Graphic = Screens/FlyDP
+    TiledGraphic = true
     InitialAngle = None
-    SetY = 2,-226
+    SetY = 2,-200
     SetVisible = 2,true
     SetOpacity = 2,0
     MoveOpacity = 2,2,255
-    MoveY = 2,26,0
+    MoveY = 2,26,200
     MoveOpacity = 4,23,255
     MoveOpacity = 27,1,0
 <SE>

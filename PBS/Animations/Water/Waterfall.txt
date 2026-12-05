@@ -19,6 +19,7 @@ Credit = Clara
     InitialAngle = None
     Emitter = Straight
     EmitterRate = 10
+    SetZ = 10,0
     SetZoomX = 10,40
     SetZoomY = 10,40
     SetVisible = 10,true

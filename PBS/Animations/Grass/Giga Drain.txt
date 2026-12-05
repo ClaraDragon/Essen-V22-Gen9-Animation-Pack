@@ -166,7 +166,7 @@ Credit = Clara
     Play = 4,Grass/GigaDrain
     Play = 37,Common/HealthUp
 #-------------------------------
-[Move,GIGADRAIN]
+[OppMove,GIGADRAIN]
 Name = [Foe] Essentials
 HidesDataBoxes = true
 Credit = Clara

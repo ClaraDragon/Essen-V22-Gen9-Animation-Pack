@@ -3,7 +3,7 @@
 [Common,MegaEvolution2]
 Name = Essentials
 NoTarget = true
-Credit = Clara
+Credit = Anon
 <User>
     SetX = 5,8
     MoveX = 5,3,-8

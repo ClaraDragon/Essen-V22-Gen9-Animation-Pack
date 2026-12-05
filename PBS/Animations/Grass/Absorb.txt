@@ -176,7 +176,7 @@ Credit = Clara
     Play = 6,Grass/Absorb
     Play = 33,Common/HealthUp
 #-------------------------------
-[Move,ABSORB]
+[OppMove,ABSORB]
 Name = [Foe] Essentials
 HidesDataBoxes = true
 Credit = Clara
