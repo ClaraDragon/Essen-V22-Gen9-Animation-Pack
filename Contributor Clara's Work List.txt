@@ -1,0 +1,12 @@
+Clara's Move Animations List (Resource Contributor)
+
+Clara's Move Animations List 
+
+1 Mega Evolution			(Battle Mechanic Animation)
+2 Flamethrower				(Attack Move)
+3 Waterfall					(Attack Move)
+4 Absorb					(Attack Move)
+5 Mega Drain				(Attack Move)
+6 Giga Drain				(Attack Move)
+7 Bulldoze					(Attack Move)
+8 Waterfall 				(Attack Move)

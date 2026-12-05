@@ -282,7 +282,6 @@ Will-O-Wisp
 
 Canon Flying Type Moves 
 
-Acrobatics
 Aerial Ace 
 Aeroblast
 Air Slash
@@ -297,7 +296,6 @@ Drill Peck
 Dual Wingbeat
 Feather Dance
 Floaty Fall
-Fly
 Hurricane
 Max Airstream
 Mirror Move
@@ -330,7 +328,6 @@ Phantom Force
 Poltergeist
 Rage Fist
 Shadow Bone
-Shadow Claw
 Shadow Force
 Shadow Punch
 Shadow Sneak
@@ -505,7 +502,6 @@ Focus Energy
 Frustration
 Fury Attack
 Giga Impact
-Glare
 Guillotine
 Happy Hour
 Head Charge
@@ -586,7 +582,6 @@ Sleep Talk
 Smelling Salts
 Smokescreen
 Snore
-Soft-Boiled
 Spike Cannon
 Spit Up
 Splash
@@ -728,7 +723,6 @@ Stored Power
 Synchronoise
 Take Heart
 Telekinesis
-Teleport
 Trick
 Trick Room
 Twin Beam

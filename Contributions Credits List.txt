@@ -23,17 +23,25 @@ Hazy Crazy's Move Animations List
 19 Flash					(Status Move)
 20 Strength					(Attack Move)
 21 Rock Smash				(Attack Move)
+22 Teleport					(Status Move)
+23 Fly						(Charging Attack Phase Move)
+24 Soft-Boiled				(Status Move)
+25 Acrobatics				(Attack Move)
+26 Shadow Claw				(Attack Move)
+27 Glare 					(Status Move)
 
-Clara's Move Animations List 
+Clara's Move Animations List (Resource Contributor/Essen V22 Animation Pack Plugin Creator)
 
 1 Mega Evolution			(Battle Mechanic Animation)
 2 Flamethrower				(Attack Move)
-3 Absorb              (Attack Move)
-4 Mega Drain          (Attack Move)
-5 Giga Drain          (Attack Move)
-6 Earthquake          (Attack Move)
-7 Bulldoze            (Attack Move)
-8 Waterfall           (Attack Move)
+3 Waterfall					(Attack Move)
+4 Absorb					(Attack Move)
+5 Mega Drain				(Attack Move)
+6 Giga Drain				(Attack Move)
+7 Bulldoze					(Attack Move)
+8 Waterfall 				(Attack Move)
+9 Earthquake				(Attack Move)
+10 Snowscape				(Weather Condition)
 
 Pending... (Resource Role/Contributor)
 

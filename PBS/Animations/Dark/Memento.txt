@@ -1,7 +1,7 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [Move,MEMENTO]
-Name = Memento
+Name = Essentials
 HidesDataBoxes = true
 Credit = Hazy Crazy
 <User>
