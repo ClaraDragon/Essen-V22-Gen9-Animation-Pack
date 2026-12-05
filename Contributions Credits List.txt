@@ -27,8 +27,9 @@ Hazy Crazy's Move Animations List
 23 Fly						(Charging Attack Phase Move)
 24 Soft-Boiled				(Status Move)
 25 Acrobatics				(Attack Move)
+26 Shadow Claw				(Attack Move)
 
-Clara's Move Animations List (Resource Contributor)
+Clara's Move Animations List (Resource Contributor/Essen V22 Animation Pack Plugin Creator)
 
 1 Mega Evolution			(Battle Mechanic Animation)
 2 Flamethrower				(Attack Move)
@@ -38,6 +39,8 @@ Clara's Move Animations List (Resource Contributor)
 6 Giga Drain				(Attack Move)
 7 Bulldoze					(Attack Move)
 8 Waterfall 				(Attack Move)
+9 Earthquake				(Attack Move)
+10 Snowscape				(Weather Condition)
 
 Pending... (Resource Role/Contributor)
 
