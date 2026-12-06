@@ -48,6 +48,11 @@ Clara's Move Animations List (Resource Contributor/Essen V22 Animation Pack Plug
 13 Trailblaze				(Attack Move)
 14 Tailwind					(Status Move)
 15 Extrasensory				(Attack Move)
+16 Night Daze				(Attack Move)
+17 Sucker Punch 			(Attack Move)
+18 Body Slam 				(Attack Move)
+19 Haze 					(Status Move)
+20 Sludge Wave 				(Attack Move)
 
 Pending... (Resource Role/Contributor)
 

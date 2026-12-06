@@ -47,7 +47,6 @@ Lash Out
 Malicious Moonsault
 Max Darkness
 Nasty Plot
-Night Daze
 Night Slash
 Obstruct
 Parting Shot
@@ -59,7 +58,6 @@ Quash
 Ruination
 Snarl
 Snatch
-Sucker Punch
 Switcheroo
 Taunt
 Thief
@@ -430,7 +428,6 @@ Freezy Frost
 Frost Breath
 Glacial Lance
 Glaciate
-Haze
 Ice Ball
 Ice Burn
 Ice Fang
@@ -458,7 +455,6 @@ Bestow
 Bide
 Block
 Blood Moon
-Body Slam
 Boomburst
 Breakneck Blitz
 Camouflage
@@ -642,7 +638,6 @@ Poison Tail
 Purify
 Shell Side Arm
 Sludge Bomb
-Sludge Wave
 Smog
 Toxic
 Toxic Thread
