@@ -6,7 +6,6 @@ Heal Order
 Infestation
 Lunge
 Max Flutterfly
-Megahorn
 Pollen Puff
 Powder
 Rage Powder 
