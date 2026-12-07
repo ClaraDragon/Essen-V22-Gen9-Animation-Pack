@@ -195,7 +195,6 @@ Combat Torque
 Counter
 Cross Chop
 Drain Punch
-Dynamic Punch
 Final Gambit
 Flying Press
 Focus Blast
