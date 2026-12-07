@@ -194,7 +194,6 @@ Collision Course
 Combat Torque
 Counter
 Cross Chop
-Detect
 Drain Punch
 Dynamic Punch
 Final Gambit
@@ -312,7 +311,6 @@ Destiny Bond
 Hex
 Infernal Parade
 Last Respects
-Lick
 Max Phantasm
 Menacing Moonraze Maelstrom
 Moongeist Beam

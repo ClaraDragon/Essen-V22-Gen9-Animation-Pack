@@ -30,6 +30,8 @@ Hazy Crazy's Move Animations List
 26 Shadow Claw				(Attack Move)
 27 Glare 					(Status Move)
 28 Megahorn					(Attack Move)
+29 Detect					(Status Move)
+30 Lick						(Attack Move)	
 
 Clara's Move Animations List (Resource Contributor/Essen V22 Animation Pack Plugin Creator)
 
