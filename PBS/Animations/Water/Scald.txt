@@ -1,7 +1,7 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [Move,SCALD]
-Name = Essentials
+Name = V22 Animations Pack
 HidesDataBoxes = true
 Credit = Clara
 <User>
