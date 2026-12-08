@@ -33,6 +33,7 @@ Hazy Crazy's Move Animations List
 29 Detect					(Status Move)
 30 Lick						(Attack Move)	
 31 Dynamic Punch 			(Attack Move)
+32 Belly Drum 				(Status Move)
 
 Clara's Move Animations List (Resource Contributor/Essen V22 Animation Pack Plugin Creator)
 
