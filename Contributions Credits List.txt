@@ -56,6 +56,10 @@ Clara's Move Animations List (Resource Contributor/Essen V22 Animation Pack Plug
 18 Body Slam 				(Attack Move)
 19 Haze 					(Status Move)
 20 Sludge Wave 				(Attack Move)
+21 Dragon Pulse				(Attack Move)
+22 Fickle Beam				(Attack Move)
+23 Energy Ball 				(Attack Move)
+24 Heal Bell				(Status Move)
 
 Pending... (Resource Role/Contributor)
 

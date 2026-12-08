@@ -83,14 +83,12 @@ Dragon Dance
 Dragon Darts
 Dragon Energy
 Dragon Hammer
-Dragon Pulse
 Dragon Rage
 Dragon Rush
 Dragon Tail
 Dual Chop
 Dynamax Cannon
 Eternabeam
-Fickle Beam
 Glaive Rush
 Max Wyrmwind
 Nihil Light
@@ -341,7 +339,6 @@ Bullet Seed
 Chloroblast
 Cotton Spore
 Drum Beating
-Energy Ball
 Flower Trick
 Forest's Curse
 Frenzy Plant
@@ -493,7 +490,6 @@ Giga Impact
 Guillotine
 Happy Hour
 Head Charge
-Heal Bell
 Helping Hand
 Hidden Power
 Hold Back

@@ -22,3 +22,7 @@ Clara's Move Animations List
 18 Body Slam 				(Attack Move)
 19 Haze 					(Status Move)
 20 Sludge Wave 				(Attack Move)
+21 Dragon Pulse				(Attack Move)
+22 Fickle Beam				(Attack Move)
+23 Energy Ball 				(Attack Move)
+24 Heal Bell				(Status Move)
