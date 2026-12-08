@@ -7,8 +7,6 @@ Credit = Clara
 <mi amiga la toxica>
     Focus = UserAndTarget
     Graphic = smog 3
-    FoeInvertX = true
-    FoeInvertY = true
     InitialAngle = None
     RandomInvertAngle = true
     RandomInvertFlip = true
