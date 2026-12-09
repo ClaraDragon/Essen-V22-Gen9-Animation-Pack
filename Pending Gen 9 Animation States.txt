@@ -63,7 +63,6 @@ Battle Mechanic Animations
 Z-Move Use
 Dynamax Activation
 Dynamax Deactive
-Tera Activation 
 Tera Deactive 
 Shadow Pokemon Aura
 Shadow Pokemon Hyper Mode 

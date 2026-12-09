@@ -26,3 +26,8 @@ Clara's Move Animations List
 22 Fickle Beam				(Attack Move)
 23 Energy Ball 				(Attack Move)
 24 Heal Bell				(Status Move)
+25 Metal Sound				(Status Move)
+26 Roar 					(Status Move)
+27 Sweet Kiss 				(Status Move)
+28 Howl						(Status Move)
+29 Terastallize				(Battle Mechanic Animation)

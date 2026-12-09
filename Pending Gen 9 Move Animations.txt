@@ -175,7 +175,6 @@ Sparkly Swirl
 Spirit Break
 Springtide Storm
 Strange Steam
-Sweet Kiss
 Twinkle Tackle
 
 Canon Fighting Type Moves 
@@ -495,7 +494,6 @@ Hold Back
 Hold Hands
 Horn Attack
 Horn Drill
-Howl
 Hyper Beam
 Hyper Drill
 Hyper Fang
@@ -545,7 +543,6 @@ Retaliate
 Return
 Revelation Dance
 Revival Blessing
-Roar
 Rock Climb
 Round
 Safeguard
@@ -756,7 +753,6 @@ Make It Rain
 Max Steelspike
 Metal Burst
 Metal Claw
-Metal Sound
 Meteor Mash
 Searing Sunraze Smash
 Shelter
