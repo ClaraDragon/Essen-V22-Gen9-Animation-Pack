@@ -793,7 +793,6 @@ Origin Pulse
 Razor Shell
 Scald
 Snipe Shot
-Soak
 Sparkling Aria
 Splishy Splash
 Steam Eruption
