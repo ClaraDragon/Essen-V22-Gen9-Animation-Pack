@@ -39,15 +39,16 @@ Credit = Hazy Crazy
     Focus = Target
     Graphic = scratch
     InitialAngle = None
+    SetY = 0,14
     SetZ = 0,0
     SetZoomX = 0,60
     SetZoomY = 0,50
     SetVisible = 0,true
     SetColor = 0,F6AA78FF
     MoveColor = 0,6,F6AA789B
+    MoveY = 0,8,0
     SetOpacity = 6,255
     MoveOpacity = 6,5,0
-    SetY = 8,0
     MoveY = 8,3,-55
 <SE>
     Play = 0,Ghost/Lick
