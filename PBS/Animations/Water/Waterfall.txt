@@ -1,7 +1,7 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [Move,WATERFALL]
-Name = Essentials
+Name = V22 Animations Pack
 HidesDataBoxes = true
 Credit = Clara
 <User>
@@ -103,10 +103,9 @@ Credit = Clara
     SetY = 0,-200
     SetVisible = 0,true
     SetColor = 0,FFFFFFFF
-    MoveColor = 0,2,FFFFFF00
+    MoveColor = 0,3,FFFFFF00
     MoveY = 0,28,0
-    SetOpacity = 2,255
-    MoveOpacity = 2,26,255
+    SetOpacity = 28,255
     MoveOpacity = 28,4,0
 <Target>
     SetColor = 10,20A0D000
