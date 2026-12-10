@@ -35,6 +35,7 @@ Hazy Crazy's Move Animations List
 31 Dynamic Punch 			(Attack Move)
 32 Belly Drum 				(Status Move)
 33 Soak 					(Status Move)
+34 Feint Attack 			(Attack Move)
 
 Clara's Move Animations List (Resource Contributor/Essen V22 Animation Pack Plugin Creator)
 
