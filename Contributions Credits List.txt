@@ -38,6 +38,8 @@ Hazy Crazy's Move Animations List
 34 Feint Attack 			(Attack Move)
 35 Sharpen					(Status Move)
 36 Harsh Sunlight			(Weather Effect, Desolate Land Ability)
+37 Heavy Rain				(Weather Effect, Primordial Sea Ability)
+38 Strong Winds				(Weather Effect, Delta Stream Ability)
 
 Clara's Move Animations List (Resource Contributor/Essen V22 Animation Pack Plugin Creator)
 

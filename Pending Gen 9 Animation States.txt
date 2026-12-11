@@ -22,10 +22,8 @@ Wrap
 
 Weather Animations
 
-Snow
-Fog
-Heavy Rain (Primordial Sea Ability)
-Strong Winds (Delta Stream Ability)
+Snow	(The V22 Gen 9 Pack means this acts the same as Hail, can be skipped)
+Fog		(Does not exist in Stock V22 Essentials, can be skipped)
 Shadowy Aura (Shadow Sky)
 
 Ability Effect Animations
