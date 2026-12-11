@@ -36,6 +36,7 @@ Hazy Crazy's Move Animations List
 32 Belly Drum 				(Status Move)
 33 Soak 					(Status Move)
 34 Feint Attack 			(Attack Move)
+35 Sharpen					(Status Move)
 
 Clara's Move Animations List (Resource Contributor/Essen V22 Animation Pack Plugin Creator)
 

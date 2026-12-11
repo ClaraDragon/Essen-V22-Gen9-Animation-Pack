@@ -548,7 +548,6 @@ Safeguard
 Screech
 Secret Power
 Self-Destruct
-Sharpen
 Shed Tail
 Shell Smash
 Simple Beam

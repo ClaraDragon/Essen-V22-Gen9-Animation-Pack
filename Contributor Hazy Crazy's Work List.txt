@@ -36,3 +36,4 @@ Hazy Crazy's Move Animations List
 32 Belly Drum 				(Status Move)
 33 Soak 					(Status Move)
 34 Feint Attack 			(Attack Move)
+35 Sharpen					(Status Move)
