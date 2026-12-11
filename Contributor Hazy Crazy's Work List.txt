@@ -37,3 +37,4 @@ Hazy Crazy's Move Animations List
 33 Soak 					(Status Move)
 34 Feint Attack 			(Attack Move)
 35 Sharpen					(Status Move)
+36 Harsh Sunlight			(Weather Effect, Desolate Land Ability)

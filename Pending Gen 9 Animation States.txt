@@ -24,7 +24,6 @@ Weather Animations
 
 Snow
 Fog
-Extreme Sunlight (Desolate Land Ability)
 Heavy Rain (Primordial Sea Ability)
 Strong Winds (Delta Stream Ability)
 Shadowy Aura (Shadow Sky)
