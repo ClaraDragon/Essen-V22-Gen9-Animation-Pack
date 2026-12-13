@@ -851,8 +851,7 @@ Shadow Storm
 Shadow Fire 	
 Shadow Bolt 	
 Shadow Chill 	
-Shadow Blast 	
-Shadow Sky 		
+Shadow Blast 		
 Shadow Hold 	
 Shadow Mist 	
 Shadow Panic 	
