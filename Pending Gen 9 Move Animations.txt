@@ -15,7 +15,6 @@ Silk Trap
 Silver Wind 
 Skitter Smack 
 Spider Web 
-String Shot 
 U-Turn 
 X-Scissor
 
@@ -58,7 +57,6 @@ Ruination
 Snarl
 Snatch
 Switcheroo
-Taunt
 Thief
 Throat Chop
 Topsy-Turvy
@@ -627,7 +625,6 @@ Shell Side Arm
 Sludge Bomb
 Smog
 Toxic
-Toxic Thread
 Venom Drench
 
 Canon Psychic Type Moves 
@@ -651,7 +648,6 @@ Guard Swap
 Heal Block
 Heal Pulse
 Healing Wish
-Heart Stamp
 Heart Swap
 Hyperspace Hole
 Imprison
@@ -767,7 +763,6 @@ Tachyon Cutter
 Canon Water Type Moves 
 
 Aqua Cutter
-Aqua Jet
 Aqua Step
 Bouncy Bubble
 Brine
@@ -783,7 +778,6 @@ Hydro Steam
 Hydro Vortex
 Jet Punch
 Life Dew
-Liquidation
 Max Geyser
 Oceanic Operetta
 Octazooka

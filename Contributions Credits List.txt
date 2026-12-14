@@ -75,6 +75,12 @@ Clara's Move Animations List (Resource Contributor/Essen V22 Animation Pack Plug
 27 Sweet Kiss 				(Status Move, Fairy Type)
 28 Howl						(Status Move, Normal Type)
 29 Terastallize				(Battle Mechanic Animation)
+30 String Shot				(Status Move, Bug Type)
+31 Taunt					(Status Move, Dark Type)
+32 Aqua Jet					(Attack Move, Water Type)
+33 Toxic Thread				(Status Move Poison Type)
+34 Heart Stamp				(Attack Move, Psychic Type)
+35 Liquidation				(Attack Move, Water Type)
 
 Pending... (Resource Role/Contributor)
 
