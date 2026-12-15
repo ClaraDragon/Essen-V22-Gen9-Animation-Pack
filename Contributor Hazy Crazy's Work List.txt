@@ -44,3 +44,4 @@ Hazy Crazy's Move Animations List
 40 Shadowy Aura				(Weather Effect)
 41 Shadow Pokemon 			(Common Animation, Shadow Pokemon detected)
 42 Confuse Ray				(Status Move, Ghost Type)
+43 Shadow Rush				(Attack Move, Shadow Type)
