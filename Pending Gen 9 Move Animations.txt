@@ -838,7 +838,6 @@ Canon Shadow Moves
 Shadow Break 	
 Shadow Wave 	
 Shadow Rave 	
-Shadow Storm 	
 Shadow Fire 	
 Shadow Bolt 	
 Shadow Chill 	

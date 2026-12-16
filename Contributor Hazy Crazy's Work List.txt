@@ -46,3 +46,4 @@ Hazy Crazy's Move Animations List
 42 Confuse Ray				(Status Move, Ghost Type)
 43 Shadow Rush				(Attack Move, Shadow Type)
 44 Shadow Blitz				(Attack Move, Shadow Type)
+45 Shadow Storm 			(Attack Move, Shadow Type)
