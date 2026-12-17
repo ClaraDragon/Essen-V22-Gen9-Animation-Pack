@@ -47,6 +47,7 @@ Hazy Crazy's Move Animations List
 43 Shadow Rush				(Attack Move, Shadow Type)
 44 Shadow Blitz				(Attack Move, Shadow Type)
 45 Shadow Storm 			(Attack Move, Shadow Type)
+46 Shadow Blast				(Attack Move, Shadow Type)
 
 Clara's Move Animations List (Resource Contributor/Essen V22 Animation Pack Plugin Creator)
 
@@ -85,6 +86,11 @@ Clara's Move Animations List (Resource Contributor/Essen V22 Animation Pack Plug
 33 Toxic Thread				(Status Move Poison Type)
 34 Heart Stamp				(Attack Move, Psychic Type)
 35 Liquidation				(Attack Move, Water Type)
+36 Mean Look 				(Status Move, Normal Type)
+37 Meditate 				(Stauts Move, Psychic Type)
+38 Fissure					(Attack Move, Ground Type)
+39 Night Shade				(Attack Move, Ghost Type)
+40 Vital Throw				(Attack Move, Fighting Type)
 
 Pending... (Resource Role/Contributor)
 

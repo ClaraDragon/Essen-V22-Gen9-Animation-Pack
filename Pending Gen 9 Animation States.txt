@@ -1,11 +1,28 @@
 Status Animations
 
-Frostbite
-Drowzy
+Aqua Ring
+Crititcal Hit Rate Up
 Curse
-Leech Seed
+Curse 
+Drowzy
+Electric Terrain
+Frostbite
+Grassy Terrain
+Infestation
+Leech Seed 
+Magma Storm
+Misty Terrain
 Nightmare
+Octolock
+Powder
+Psychic Terrain
+Rainbow (Water + Fire Pledge)
 Salt Cure
+Sea of Fire (Fire + Grass Pledge)
+Swamp (Water + Grass Pledge)
+Syrup Bomb 
+Toxic
+Wrap
 
 Trapping/Binding Animations
 
@@ -24,11 +41,13 @@ Weather Animations
 
 Snow	(The V22 Gen 9 Pack means this acts the same as Hail, can be skipped)
 Fog		(Does not exist in Stock V22 Essentials, can be skipped)
+Snowstorm
 
 As of the 13th December 2026, all stock Essentials V22 Weather Effects are now animated! 
 
 Ability Effect Animations
 
+Commander
 Disguise
 Run Away
 
@@ -41,25 +60,47 @@ Smoke Ball
 
 Attack State Animations 
 
+Baneful Bunker
+Beak Blast
 Bide
-Phantom Force
-Shadow Force
-Ingrain
-Thrash
-Petal Dance
-Outrage
-Raging Fury
-Fly 
 Bounce 
-Dive 
+Burning Bulwark
+Clamp
+Crafty Shield
 Dig 
-Uproar
+Dive 
+Fire Spin 
+Fly 
+Focus Punch 
 Future Sight 
+Healing Wish
+Ingrain
+Kings Shield
+Lunar Dance
+Obstruct
+Outrage
+Petal Dance
+Phantom Force
+Quick Guard
+Raging Fury
+Shadow Force
+Shell Trap
+Silk Trap
+Spiky Shield
+Thrash
+Uproar
+Wide Guard
 
 Battle Mechanic Animations
 
-Z-Move Use
 Dynamax Activation
 Dynamax Deactive
-Tera Deactive 
+Primal Groudon Red Orb
+Primal Kyogre Blue Orb
 Shadow Pokemon Hyper Mode 
+Tera Deactive 
+Z-Move Use
+
+Item Use Animations 
+
+Eat Berry 

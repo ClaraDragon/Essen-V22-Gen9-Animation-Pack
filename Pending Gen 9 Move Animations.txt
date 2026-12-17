@@ -222,7 +222,6 @@ Triple Kick
 Upper Hand
 Vacuum Wave
 Victory Dance
-Vital Throw
 Wake-Up Slap
 
 Canon Fire Type Moves 
@@ -307,7 +306,6 @@ Max Phantasm
 Menacing Moonraze Maelstrom
 Moongeist Beam
 Never-Ending Nightmare
-Night Shade
 Nightmare
 Ominous Wind
 Phantom Force
@@ -385,7 +383,6 @@ Bonemerang
 Dig
 Drill Run
 Earth Power
-Fissure
 Headlong Rush
 High Horsepower
 Land's Wrath
@@ -503,7 +500,6 @@ Lucky Chant
 Max Guard
 Max Strike
 Me First
-Mean Look
 Mega Kick
 Mega Punch
 Metronome
@@ -662,7 +658,6 @@ Magic Coat
 Magic Powder
 Magic Room
 Max Mindstorm
-Meditate
 Miracle Eye
 Mirror Coat
 Mist Ball
@@ -840,8 +835,7 @@ Shadow Wave
 Shadow Rave 	
 Shadow Fire 	
 Shadow Bolt 	
-Shadow Chill 	
-Shadow Blast 		
+Shadow Chill 		
 Shadow Hold 	
 Shadow Mist 	
 Shadow Panic 	
