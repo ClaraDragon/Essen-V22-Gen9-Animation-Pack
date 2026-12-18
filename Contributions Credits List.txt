@@ -48,6 +48,7 @@ Hazy Crazy's Move Animations List
 44 Shadow Blitz				(Attack Move, Shadow Type)
 45 Shadow Storm 			(Attack Move, Shadow Type)
 46 Shadow Blast				(Attack Move, Shadow Type)
+47 X-Scissor				(Attack Move, Bug Type)
 
 Clara's Move Animations List (Resource Contributor/Essen V22 Animation Pack Plugin Creator)
 
