@@ -49,3 +49,5 @@ Hazy Crazy's Move Animations List
 45 Shadow Storm 			(Attack Move, Shadow Type)
 46 Shadow Blast				(Attack Move, Shadow Type)
 47 X-Scissor				(Attack Move, Bug Type)
+48 Dual Chop 				(Attack Move, Dragon Type)
+49 Withdraw					(Status Move, Water Type)

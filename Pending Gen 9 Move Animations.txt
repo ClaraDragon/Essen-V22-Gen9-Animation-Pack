@@ -27,7 +27,6 @@ Brutal Swing
 Ceaseless Edge
 Comeuppance
 Crunch
-Dark Pulse
 Dark Void
 Darkest Lariat
 Embargo
@@ -82,7 +81,6 @@ Dragon Hammer
 Dragon Rage
 Dragon Rush
 Dragon Tail
-Dual Chop
 Dynamax Cannon
 Eternabeam
 Glaive Rush
@@ -789,7 +787,6 @@ Water Sport
 Water Spout
 Wave Crash
 Whirlpool
-Withdraw
 
 Canon G-Max Moves
 
