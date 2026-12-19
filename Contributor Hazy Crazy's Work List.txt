@@ -51,3 +51,5 @@ Hazy Crazy's Move Animations List
 47 X-Scissor				(Attack Move, Bug Type)
 48 Dual Chop 				(Attack Move, Dragon Type)
 49 Withdraw					(Status Move, Water Type)
+50 Chip Away				(Attack Move, Normal Type)
+51 Close Combat				(Attack Move, Fighting Type)

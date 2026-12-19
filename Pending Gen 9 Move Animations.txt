@@ -179,7 +179,6 @@ Axe Kick
 Body Press
 Brick Break
 Circle Throw
-Close Combat
 Coaching
 Collision Course
 Combat Torque
@@ -442,7 +441,6 @@ Breakneck Blitz
 Camouflage
 Captivate
 Celebrate
-Chip Away
 Comet Punch
 Confide
 Constrict
