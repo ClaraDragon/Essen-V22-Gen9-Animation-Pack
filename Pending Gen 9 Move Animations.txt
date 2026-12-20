@@ -597,7 +597,6 @@ Belch
 Clear Smog
 Coil
 Corrosive Gas
-Cross Poison
 Dire Claw
 Gastro Acid
 Gunk Shot

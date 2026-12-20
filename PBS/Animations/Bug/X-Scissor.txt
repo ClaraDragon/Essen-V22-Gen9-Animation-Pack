@@ -2,9 +2,9 @@
 #-------------------------------
 [Move,XSCISSOR]
 Name = V22 Animation Pack
+NoUser = true
 HidesDataBoxes = true
 Credit = Hazy Crazy
-<User>
 <Target>
     SetX = 2,0
     MoveX = 2,2,-10
