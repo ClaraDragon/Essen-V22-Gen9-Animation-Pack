@@ -54,6 +54,8 @@ Hazy Crazy's Move Animations List
 50 Chip Away				(Attack Move, Normal Type)
 51 Close Combat				(Attack Move, Fighting Type)
 52 Cross Poison 			(Attack Move, Poison Type)
+53 After You				(Status Move, Normal Type)
+54 Agility					(Status Move, Psychic Type)
 
 Clara's Move Animations List (Resource Contributor/Essen V22 Animation Pack Plugin Creator)
 

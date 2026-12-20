@@ -428,7 +428,6 @@ Triple Axel
 Canon Normal Type Moves 
 
 Acupressure
-After You
 Assist
 Barrage
 Baton Pass
@@ -618,7 +617,6 @@ Venom Drench
 
 Canon Psychic Type Moves 
 
-Agility
 Ally Switch 
 Amnesia
 Barrier
