@@ -1,9 +1,9 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [Move,AQUATAIL]
-Name = Essentials
+Name = V22 Animations Pack
 HidesDataBoxes = true
-Credit = Anon
+Credit = Clara
 <User>
     SetY = 0,0
     MoveY = 0,3,20
