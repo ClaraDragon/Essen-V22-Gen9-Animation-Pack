@@ -26,7 +26,6 @@ Black Hole Eclipse
 Brutal Swing
 Ceaseless Edge
 Comeuppance
-Crunch
 Dark Void
 Darkest Lariat
 Embargo
@@ -549,10 +548,8 @@ Smokescreen
 Snore
 Spike Cannon
 Spit Up
-Splash
 Spotlight
 Stockpile
-Stomp
 Stuff Cheeks
 Super Fang
 Supersonic
