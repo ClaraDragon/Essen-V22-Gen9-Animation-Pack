@@ -413,7 +413,6 @@ Ice Ball
 Ice Burn
 Ice Fang
 Ice Hammer
-Ice Shard
 Ice Spinner
 Icicle Crash
 Icicle Spear
@@ -760,7 +759,6 @@ Hydro Pump
 Hydro Steam
 Hydro Vortex
 Jet Punch
-Life Dew
 Max Geyser
 Oceanic Operetta
 Octazooka

@@ -101,6 +101,8 @@ Clara's Move Animations List (Resource Contributor/Essen V22 Animation Pack Plug
 38 Fissure					(Attack Move, Ground Type)
 39 Night Shade				(Attack Move, Ghost Type)
 40 Vital Throw				(Attack Move, Fighting Type)
+41 Life Dew					(Status Move, Water Type)
+42 Ice Shard				(Attack Move, Ice Type)
 
 Pending... (Resource Role/Contributor)
 
