@@ -56,6 +56,8 @@ Hazy Crazy's Move Animations List
 52 Cross Poison 			(Attack Move, Poison Type)
 53 After You				(Status Move, Normal Type)
 54 Agility					(Status Move, Psychic Type)
+55 Stomp					(Attack Move, Normal Type)
+56 Splash					(Status Move, Normal Type)
 
 Clara's Move Animations List (Resource Contributor/Essen V22 Animation Pack Plugin Creator)
 
