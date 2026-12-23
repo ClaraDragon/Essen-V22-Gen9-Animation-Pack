@@ -58,3 +58,4 @@ Hazy Crazy's Move Animations List
 54 Agility					(Status Move, Psychic Type)
 55 Stomp					(Attack Move, Normal Type)
 56 Splash					(Status Move, Normal Type)
+57 Skitter Smack			(Attack Move, Bug Type)
