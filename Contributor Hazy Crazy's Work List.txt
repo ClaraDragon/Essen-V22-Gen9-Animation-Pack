@@ -66,3 +66,4 @@ Hazy Crazy's Move Animations List
 62 Stun Spore				(Stauts Move, Grass Type)
 63 Ominous Wind				(Attack Move, Ghost Type)
 64 Bone Club				(Attack Move, Ground Type)
+65 Endure					(Status Move, Normal Type)

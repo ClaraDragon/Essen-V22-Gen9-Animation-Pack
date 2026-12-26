@@ -1,0 +1,70 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,ENDURE]
+Name = V22 Animation Pack
+NoTarget = true
+Credit = Hazy Crazy
+<User>
+    SetX = 0,0
+    MoveX = 0,1,5
+    MoveX = 1,1,0
+    SetColor = 2,FFFFFF00
+    MoveX = 2,1,5
+    MoveColor = 2,20,FF00007D
+    SetZoomX = 3,100
+    SetZoomY = 3,100
+    MoveZoomX = 3,2,90
+    MoveZoomY = 3,2,95
+    MoveX = 3,3,0
+    MoveZoomX = 5,3,90
+    MoveZoomY = 5,3,95
+    MoveX = 6,1,5
+    MoveX = 7,1,0
+    MoveZoomX = 8,2,80
+    MoveZoomY = 8,2,90
+    MoveZoomX = 10,1,70
+    MoveZoomY = 10,1,85
+    MoveZoomX = 11,2,70
+    MoveZoomY = 11,2,85
+    MoveZoomX = 13,9,100
+    MoveZoomY = 13,9,100
+    MoveColor = 22,6,FF000000
+<Enduring Energy>
+    Focus = User
+    Graphic = blast
+    InitialAngle = None
+    Emitter = NoMovement
+    EmitterRate = 15
+    SetY = 0,0
+    SetZoomX = 0,40
+    SetZoomY = 0,40
+    SetVisible = 0,true
+    SetColor = 0,FFFFFFFF
+    MoveColor = 0,3,F8FA70FF
+    MoveZoomX = 0,6,60
+    MoveZoomY = 0,6,130
+    MoveY = 0,11,-32
+    SetOpacity = 6,255
+    MoveOpacity = 6,5,0
+    SetX = 11,-2
+    SetEmitting = 0,true
+    SetEmitting = 17,false
+    SetSpawnX = 0,64
+    SetSpawnXRange = 0,16
+    SetSpawnY = 0,0
+    SetSpawnYRange = 0,64
+    SetEmitZoomMultiplier = 0,50
+    MoveSpawnX = 0,3,0
+    MoveEmitZoomMultiplier = 0,3,100
+    MoveSpawnX = 3,3,-64
+    MoveEmitZoomMultiplier = 3,3,50
+    MoveSpawnX = 6,3,0
+    MoveEmitZoomMultiplier = 6,3,100
+    MoveSpawnX = 9,3,64
+    MoveEmitZoomMultiplier = 9,3,50
+    MoveSpawnX = 12,3,0
+    MoveEmitZoomMultiplier = 12,3,100
+    MoveSpawnX = 15,2,-64
+    MoveEmitZoomMultiplier = 15,2,50
+<SE>
+    Play = 0,Normal/Endure

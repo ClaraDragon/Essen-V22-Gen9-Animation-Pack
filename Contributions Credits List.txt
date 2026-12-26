@@ -66,6 +66,7 @@ Hazy Crazy's Move Animations List
 62 Stun Spore				(Status Move, Grass Type)
 63 Ominous Wind				(Attack Move, Ghost Type)
 64 Bone Club				(Attack Move, Ground Type)
+65 Endure					(Status Move, Normal Type)
 
 Clara's Move Animations List (Resource Contributor/Essen V22 Animation Pack Plugin Creator)
 
