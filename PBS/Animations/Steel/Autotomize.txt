@@ -34,7 +34,7 @@ Credit = Hazy Crazy
     MoveColor = 18,6,FFFFFF00
 <Stars Emitter>
     Focus = User
-    Graphic = stars
+    Graphic = square small
     InitialAngle = None
     Emitter = Straight
     EmitterRate = 80
