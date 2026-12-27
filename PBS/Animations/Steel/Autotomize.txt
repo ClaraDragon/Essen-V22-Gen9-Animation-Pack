@@ -1,0 +1,62 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,AUTOTOMIZE]
+Name = V22 Animation Pack
+NoTarget = true
+Credit = Hazy Crazy
+<User>
+    SetX = 0,0
+    MoveX = 0,1,15
+    SetZoomX = 1,100
+    SetZoomY = 1,100
+    SetColor = 1,FFFFFF00
+    MoveX = 1,1,15
+    MoveColor = 1,7,FFFFFFAF
+    MoveZoomX = 1,12,140
+    MoveZoomY = 1,12,70
+    MoveX = 2,1,0
+    MoveX = 3,2,30
+    MoveX = 5,1,0
+    MoveX = 6,1,15
+    MoveX = 7,1,15
+    MoveX = 8,1,0
+    MoveColor = 8,10,FFFFFFAF
+    MoveX = 9,1,15
+    MoveX = 10,1,15
+    MoveX = 11,1,0
+    MoveX = 12,1,15
+    MoveX = 13,1,15
+    MoveZoomX = 13,11,100
+    MoveZoomY = 13,11,100
+    MoveX = 14,1,0
+    MoveX = 15,1,15
+    MoveX = 16,2,0
+    MoveColor = 18,6,FFFFFF00
+<Stars Emitter>
+    Focus = User
+    Graphic = stars
+    InitialAngle = None
+    Emitter = Straight
+    EmitterRate = 80
+    SetZoomX = 3,50
+    SetZoomY = 3,50
+    SetVisible = 3,true
+    SetColor = 3,999C99FF
+    MoveZoomX = 3,4,50
+    MoveZoomY = 3,4,50
+    MoveColor = 3,4,FFFFFFFF
+    SetOpacity = 7,255
+    MoveZoomX = 7,4,0
+    MoveZoomY = 7,4,0
+    MoveOpacity = 7,4,0
+    SetEmitting = 3,true
+    SetEmitting = 16,false
+    SetSpawnXRange = 3,0
+    SetSpawnYRange = 3,0
+    SetEmitAngleOffset = 3,0
+    MoveSpawnXRange = 3,2,100
+    MoveSpawnYRange = 3,2,50
+    MoveEmitAngleOffset = 3,6,180
+    MoveEmitAngleOffset = 9,7,360
+<SE>
+    Play = 0,Steel/Autotomize

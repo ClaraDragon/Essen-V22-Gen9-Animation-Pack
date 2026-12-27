@@ -67,3 +67,4 @@ Hazy Crazy's Move Animations List
 63 Ominous Wind				(Attack Move, Ghost Type)
 64 Bone Club				(Attack Move, Ground Type)
 65 Endure					(Status Move, Normal Type)
+66 Autotomize				(Status Move, Steel Type)

@@ -49,3 +49,4 @@ Clara's Move Animations List
 45 Grass Whistle			(Status Move, Grass Type)
 46 Outrage					(Attack Move, Dragon Type)
 47 Dragon Breath			(Attack Move, Dragon Type)
+48 Body Press				(Attack Move, Fighting Type)

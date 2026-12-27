@@ -68,7 +68,6 @@ Core Enforcer
 Devastating Drake
 Draco Meteor
 Dragon Cheer
-Dragon Claw
 Dragon Dance
 Dragon Darts
 Dragon Energy
@@ -170,7 +169,6 @@ Canon Fighting Type Moves
 All-Out Pummeling
 Arm Thrust
 Axe Kick
-Body Press
 Brick Break
 Circle Throw
 Coaching
@@ -695,7 +693,6 @@ Wide Guard
 Canon Steel Type Moves 
 
 Anchor Shot
-Autotomize
 Behemoth Bash
 Behemoth Blade
 Bullet Punch
