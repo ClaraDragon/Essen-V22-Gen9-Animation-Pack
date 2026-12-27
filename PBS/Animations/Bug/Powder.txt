@@ -1,0 +1,51 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,POWDER]
+Name = V22 Animation Pack
+NoUser = true
+Credit = Hazy Crazy
+<Target>
+    SetOpacity = 0,255
+    SetColor = 0,00000000
+    MoveColor = 0,13,00000964
+    MoveOpacity = 0,26,255
+    SetX = 10,0
+    MoveX = 10,10,0
+    MoveColor = 13,13,00000900
+<Powder>
+    Focus = Target
+    Graphic = glow 2
+    InitialAngle = AlwaysParticleToFocus
+    RandomInvertAngle = true
+    RandomInvertFlip = true
+    Emitter = Projectile
+    EmitterRate = 35
+    EmitterIntensity = 5
+    SetZoomX = 0,40
+    SetZoomY = 0,40
+    SetVisible = 0,true
+    SetColor = 0,000000C8
+    MoveColor = 0,8,00000096
+    MoveZoomX = 0,16,4
+    MoveZoomY = 0,16,4
+    MoveColor = 8,8,000000C8
+    SetOpacity = 13,170
+    MoveOpacity = 13,3,0
+    SetEmitting = 0,true
+    SetEmitting = 16,false
+    SetSpawnX = 0,-64
+    SetSpawnY = 0,-80
+    SetEmitSpeed = 0,50
+    SetEmitSpeedRange = 0,40
+    SetEmitDirection = 0,0
+    SetEmitDirectionRange = 0,180
+    SetEmitGravity = 0,350
+    MoveSpawnX = 0,4,0,EaseIn
+    MoveSpawnY = 0,5,-90,EaseIn
+    MoveSpawnX = 4,4,64
+    MoveSpawnY = 5,6,-70
+    MoveSpawnX = 8,4,0
+    MoveSpawnY = 11,5,-80,EaseOut
+    MoveSpawnX = 12,4,-64,EaseOut
+<SE>
+    Play = 0,Grass/Stun Spore

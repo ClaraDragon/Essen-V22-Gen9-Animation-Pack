@@ -1,0 +1,104 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,AQUACUTTER]
+Name = V22 Animation Pack
+Credit = Clara
+<User>
+<Scratch 1>
+    Focus = Target
+    Graphic = strobe 1
+    SetX = 0,51
+    SetY = 0,-102
+    SetZ = 0,30
+    SetZoomX = 0,50
+    SetZoomY = 0,150
+    SetAngle = 0,150
+    SetOpacity = 0,0
+    SetColor = 0,0000BCA4
+    MoveOpacity = 0,1,255
+    MoveX = 0,3,-44
+    MoveY = 0,3,60
+    MoveZoomY = 0,3,200
+    MoveColor = 0,7,00FFBCA4
+    MoveOpacity = 2,5,0
+    SetVisible = 7,false
+<Scratch afterimage 1>
+    Focus = Target
+    Graphic = strobe 1
+    SetX = 1,19
+    SetY = 1,-50
+    SetZ = 1,25
+    SetZoomX = 1,50
+    SetZoomY = 1,200
+    SetAngle = 1,150
+    SetOpacity = 1,128
+    SetColor = 1,0000BCA4
+    MoveOpacity = 1,7,0
+    SetVisible = 8,false
+<Scratch afterimage 2>
+    Focus = Target
+    Graphic = strobe 1
+    SetX = 2,-12
+    SetY = 2,6
+    SetZ = 2,25
+    SetZoomX = 2,50
+    SetZoomY = 2,200
+    SetAngle = 2,150
+    SetOpacity = 2,128
+    SetColor = 2,0000BCA4
+    MoveOpacity = 2,7,0
+    SetVisible = 9,false
+<Spark spawner>
+    Focus = Target
+    Graphic = bubble pop
+    SecondLayer = true
+    Emitter = Projectile
+    EmitterRate = 80
+    SetZ = 0,5
+    SetZoomX = 0,40
+    SetZoomY = 0,40
+    SetOpacity = 0,0
+    MoveOpacity = 0,1,255
+    SetFrame = 4,1
+    MoveZoomX = 4,9,0
+    MoveZoomY = 4,9,0
+    MoveOpacity = 4,9,0
+    SetVisible = 13,false
+    SetColor = 20,0078B450
+    SetZ2 = 0,1
+    SetZoomX2 = 0,50
+    SetZoomY2 = 0,50
+    SetEmitting = 0,true
+    SetEmitting = 3,false
+    SetEmitSpeed = 0,300
+    SetEmitSpeedRange = 0,75
+    SetEmitDirection = 0,90
+    SetEmitDirectionRange = 0,120
+    SetEmitGravity = 0,500
+<Target>
+    SetY = 3,0
+    MoveY = 3,1,-5
+    MoveY = 4,2,0
+    MoveY = 6,1,-5
+    MoveY = 7,2,0
+    MoveY = 9,1,-5
+    MoveY = 10,2,0
+    MoveY = 12,1,-5
+    MoveY = 13,2,0
+<Impact>
+    Focus = Target
+    Graphic = hit
+    InitialAngle = None
+    SetX = 3,-12
+    SetY = 3,6
+    SetZoomX = 3,70
+    SetZoomY = 3,70
+    SetVisible = 3,true
+    SetOpacity = 3,255
+    SetColor = 3,FFFFFFFF
+    MoveZoomX = 3,3,140
+    MoveZoomY = 3,3,140
+    MoveColor = 3,4,0000BCA4
+    MoveOpacity = 3,5,0
+<SE>
+    Play = 0,Normal/Cut
