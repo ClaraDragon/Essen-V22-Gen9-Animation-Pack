@@ -119,6 +119,9 @@ Clara's Move Animations List (Resource Contributor/Essen V22 Animation Pack Plug
 46 Outrage					(Attack Move, Dragon Type)
 47 Dragon Breath			(Attack Move, Dragon Type)
 48 Body Press				(Attack Move, Fighting Type)
+49 Aqua Cutter				(Attack Move, Water Type)
+50 Night Slash				(Attack Move, Dark Type)
+51 Slash					(Attack Move, Normal Type)
 
 Pending... (Resource Role/Contributor)
 

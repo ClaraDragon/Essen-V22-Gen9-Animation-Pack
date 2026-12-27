@@ -39,7 +39,6 @@ Lash Out
 Malicious Moonsault
 Max Darkness
 Nasty Plot
-Night Slash
 Obstruct
 Parting Shot
 Payback
@@ -527,7 +526,6 @@ Sing
 Sketch
 Skull Bash
 Slam
-Slash
 Sleep Talk
 Smelling Salts
 Smokescreen
@@ -728,7 +726,6 @@ Tachyon Cutter
 
 Canon Water Type Moves 
 
-Aqua Cutter
 Aqua Step
 Bouncy Bubble
 Brine
