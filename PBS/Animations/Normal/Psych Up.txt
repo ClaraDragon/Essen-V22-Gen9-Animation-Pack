@@ -1,0 +1,91 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,PSYCHUP]
+Name = V22 Animation Pack
+NoTarget = true
+Credit = Hazy Crazy
+<User>
+    SetX = 5,0
+    SetY = 5,0
+    SetZoomX = 5,100
+    SetZoomY = 5,100
+    MoveX = 5,5,20
+    MoveY = 5,5,5
+    MoveZoomX = 5,5,150
+    MoveZoomY = 5,5,90
+    MoveX = 10,5,0
+    MoveY = 10,5,0
+    MoveZoomX = 10,5,100
+    MoveZoomY = 10,5,100
+    MoveX = 15,5,-20
+    MoveY = 15,5,5
+    MoveZoomX = 15,5,150
+    MoveZoomY = 15,5,90
+    MoveX = 20,5,0
+    MoveY = 20,5,0
+    MoveZoomX = 20,5,100
+    MoveZoomY = 20,5,100
+<Spiral Yellow>
+    Focus = User
+    Graphic = spiral
+    InitialAngle = None
+    SetZoomX = 5,100
+    SetZoomY = 5,100
+    SetAngle = 5,0
+    SetVisible = 5,true
+    SetOpacity = 5,125
+    SetColor = 5,FFFF00FF
+    MoveZoomX = 5,9,100
+    MoveZoomY = 5,9,100
+    MoveAngle = 5,9,360
+    MoveOpacity = 5,10,125
+    MoveZoomX = 14,11,50
+    MoveZoomY = 14,11,50
+    MoveAngle = 14,11,720
+    MoveOpacity = 15,5,125
+    MoveOpacity = 20,5,0
+<Spiral Purple>
+    Focus = User
+    Graphic = spiral
+    InitialAngle = None
+    SetX = 5,1
+    SetZoomX = 5,80
+    SetZoomY = 5,80
+    SetAngle = 5,0
+    SetVisible = 5,true
+    SetOpacity = 5,125
+    SetColor = 5,D555DCFF
+    MoveZoomX = 5,9,80
+    MoveZoomY = 5,9,80
+    MoveAngle = 5,9,360
+    MoveOpacity = 5,15,125
+    MoveZoomX = 14,11,50
+    MoveZoomY = 14,11,50
+    MoveAngle = 14,11,720
+    MoveOpacity = 20,5,0
+<Spiral Pink>
+    Focus = User
+    Graphic = spiral
+    InitialAngle = None
+    SetX = 5,1
+    SetZoomX = 5,50
+    SetZoomY = 5,50
+    SetAngle = 5,0
+    SetVisible = 5,true
+    SetOpacity = 5,125
+    SetColor = 5,EF32CBFF
+    MoveAngle = 5,9,360
+    MoveOpacity = 5,15,125
+    MoveAngle = 14,11,720
+    MoveOpacity = 20,5,0
+<Background>
+    Focus = Background
+    Graphic = Screens/black
+    InitialAngle = None
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    MoveOpacity = 0,5,195
+    MoveOpacity = 5,15,195
+    MoveOpacity = 20,5,0
+<SE>
+    Play = 5,Psychic/Psych Up
