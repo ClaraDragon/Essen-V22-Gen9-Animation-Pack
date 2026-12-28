@@ -70,6 +70,7 @@ Hazy Crazy's Move Animations List
 66 Autotomize				(Status Move, Steel Type)
 67 Psych Up					(Status Move, Normal Type)
 68 Destiny Bond 			(Status Move, Ghost Type)
+69 Power Trick				(Status Move, Psychic Type)
 
 Clara's Move Animations List (Resource Contributor/Essen V22 Animation Pack Plugin Creator)
 

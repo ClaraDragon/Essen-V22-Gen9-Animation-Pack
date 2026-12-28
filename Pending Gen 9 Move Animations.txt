@@ -633,7 +633,6 @@ Mystical Power
 Photon Geyser
 Power Split
 Power Swap
-Power Trick
 Prismatic Laser
 Psyblade
 Psychic
