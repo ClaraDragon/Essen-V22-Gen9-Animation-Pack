@@ -1,0 +1,60 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,EMBARGO]
+Name = V22 Animation Pack
+NoUser = true
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<Target>
+    SetZoomX = 0,100
+    SetZoomY = 0,100
+    MoveZoomX = 0,5,140
+    MoveZoomY = 0,5,80
+    SetColor = 1,00000000
+    MoveColor = 1,9,0000009B
+    MoveZoomX = 5,5,100
+    MoveZoomY = 5,5,100
+    MoveZoomX = 10,5,130
+    MoveZoomY = 10,5,85
+    MoveColor = 10,8,0000009B
+    MoveZoomX = 15,5,100
+    MoveZoomY = 15,5,100
+    MoveColor = 18,9,00000000
+    SetX = 20,0
+    MoveX = 20,2,5
+    MoveX = 22,2,0
+    MoveX = 24,2,5
+    MoveX = 26,2,0
+<Strobe Top>
+    Focus = Target
+    Graphic = strobe glow
+    SecondLayer = true
+    InitialAngle = AlwaysParticleToFocus
+    Emitter = Polar
+    EmitterRate = 10
+    EmitterIntensity = 10
+    SetVisible = 0,true
+    SetColor = 0,FF9BFFFF
+    MoveColor = 0,3,FF5FFFFF
+    MoveColor = 3,3,FF5FFFFF
+    MoveColor = 6,3,FF9BFFFF
+    MoveColor = 9,3,FF5FFFFF
+    MoveColor = 12,3,FF5FFFFF
+    MoveColor = 15,3,FF9BFFFF
+    SetOpacity = 17,255
+    MoveOpacity = 17,10,0
+    MoveColor = 18,3,FF5FFFFF
+    MoveColor = 21,3,FF5FFFFF
+    MoveColor = 24,3,FF9BFFFF
+    SetZoomX2 = 0,60
+    SetZoomY2 = 0,60
+    SetColor2 = 0,FFFFFFFF
+    SetFrame2 = 0,1
+    SetEmitting = 0,true
+    SetEmitting = 1,false
+    SetEmitDirectionRange = 0,180
+    SetEmitPeriodX = 0,80
+    SetEmitPeriodY = 0,200
+    SetRadiusX = 0,80
+<SE>
+    Play = 0,Dark/Embargo
