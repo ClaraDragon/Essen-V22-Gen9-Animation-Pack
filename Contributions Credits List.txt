@@ -126,6 +126,7 @@ Clara's Move Animations List (Resource Contributor/Essen V22 Animation Pack Plug
 50 Night Slash				(Attack Move, Dark Type)
 51 Slash					(Attack Move, Normal Type)
 52 Revelation Dance 		(Attack Move, Normal Type)
+53 Powder 					(Status Move, Bug Type)
 
 Pending... (Resource Role/Contributor)
 

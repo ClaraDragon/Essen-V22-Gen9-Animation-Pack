@@ -6,7 +6,6 @@ Heal Order
 Infestation
 Max Flutterfly
 Pollen Puff
-Powder
 Rage Powder 
 Savage Spin-Out 
 Signal Beam 

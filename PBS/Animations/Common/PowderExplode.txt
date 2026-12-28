@@ -2,23 +2,11 @@
 #-------------------------------
 [Common,Powder]
 Name = V22 Animation Pack
-NoUser = true
+NoTarget = true
 Credit = Clara
-<Target>
-    SetColor = 0,FFFFFF00
-    MoveColor = 0,5,00000001
-    SetX = 3,0
-    MoveX = 3,2,8
-    MoveX = 5,3,-8
-    MoveColor = 5,7,00000096
-    MoveX = 8,3,8
-    MoveX = 11,3,-8
-    MoveColor = 12,7,00000000
-    MoveX = 14,3,8
-    MoveX = 17,2,0
-    MoveColor = 19,5,FFFFFF00
+<User>
 <Burst>
-    Focus = Target
+    Focus = User
     Graphic = smog grit
     SecondLayer = true
     RandomInvertAngle = true
@@ -44,7 +32,7 @@ Credit = Clara
     SetZoomY2 = 0,90
     SetColor2 = 0,FFB000FF
 <Burst (copy)>
-    Focus = Target
+    Focus = User
     Graphic = smog grit
     SecondLayer = true
     RandomInvertAngle = true
@@ -72,7 +60,7 @@ Credit = Clara
     SetZoomY2 = 3,90
     SetColor2 = 3,FFB000FF
 <Burst (copy) (copy)>
-    Focus = Target
+    Focus = User
     Graphic = smog grit
     SecondLayer = true
     RandomInvertAngle = true
@@ -100,3 +88,4 @@ Credit = Clara
     SetZoomY2 = 7,90
     SetColor2 = 7,FFB000FF
 <SE>
+    Play = 0,Common/PowderExplode
