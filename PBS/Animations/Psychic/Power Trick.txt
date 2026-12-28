@@ -1,0 +1,96 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,POWERTRICK]
+Name = V22 Animation Pack
+NoTarget = true
+Credit = Hazy Crazy
+<User>
+    SetZoomX = 0,100
+    SetZoomY = 0,100
+    MoveZoomX = 0,5,110
+    MoveZoomY = 0,5,120
+    MoveZoomX = 5,5,100
+    MoveZoomY = 5,5,100
+    MoveZoomX = 10,5,90
+    MoveZoomY = 10,5,120
+    MoveZoomX = 15,5,100
+    MoveZoomY = 15,5,100
+<Circle Wibbly Orange>
+    Focus = User
+    Graphic = circle wibbly 1
+    InitialAngle = None
+    SetZoomX = 2,40
+    SetZoomY = 2,40
+    SetAngle = 2,0
+    SetVisible = 2,true
+    SetColor = 2,E59863FF
+    MoveZoomX = 2,8,200
+    MoveZoomY = 2,8,200
+    MoveAngle = 2,18,90
+    SetOpacity = 6,255
+    MoveOpacity = 6,8,255
+    MoveZoomX = 10,8,40
+    MoveZoomY = 10,8,40
+    MoveOpacity = 14,4,0
+<Circle Wibbly Green>
+    Focus = User
+    Graphic = circle wibbly 1
+    InitialAngle = None
+    SetZoomX = 2,60
+    SetZoomY = 2,60
+    SetAngle = 2,0
+    SetVisible = 2,true
+    SetColor = 2,98EF5BFF
+    MoveZoomX = 2,8,180
+    MoveZoomY = 2,8,180
+    MoveAngle = 2,18,180
+    SetOpacity = 6,255
+    MoveOpacity = 6,8,255
+    MoveZoomX = 10,8,50
+    MoveZoomY = 10,8,50
+    MoveOpacity = 14,4,0
+<Circle Wibbly Blue>
+    Focus = User
+    Graphic = circle wibbly 1
+    InitialAngle = None
+    SetZoomX = 2,80
+    SetZoomY = 2,80
+    SetAngle = 2,0
+    SetVisible = 2,true
+    SetColor = 2,72B0E4FF
+    MoveZoomX = 2,8,160
+    MoveZoomY = 2,8,160
+    MoveAngle = 2,18,360
+    SetOpacity = 6,255
+    MoveOpacity = 6,8,255
+    MoveZoomX = 10,8,60
+    MoveZoomY = 10,8,60
+    MoveOpacity = 14,4,0
+<Circle Glow>
+    Focus = User
+    Graphic = glow 1
+    InitialAngle = None
+    SetX = 3,1
+    SetZoomX = 3,50
+    SetZoomY = 3,50
+    SetVisible = 3,true
+    SetColor = 3,F17DE4FF
+    MoveColor = 3,3,F1FFE4FF
+    MoveZoomX = 3,5,250
+    MoveZoomY = 3,5,250
+    MoveX = 3,6,2
+    MoveColor = 6,3,F17DE4FF
+    MoveZoomX = 8,7,200
+    MoveZoomY = 8,7,200
+    MoveColor = 9,3,F1FFE4FF
+    MoveX = 9,6,3
+    MoveColor = 12,3,F17DE4FF
+    SetOpacity = 15,255
+    MoveColor = 15,3,F1FFE4FF
+    MoveX = 15,5,4
+    MoveZoomX = 15,5,0
+    MoveZoomY = 15,5,0
+    MoveOpacity = 15,5,0
+    MoveColor = 18,2,F17DE4FF
+<SE>
+    Play = 0,Psychic/Power Trick

@@ -53,3 +53,4 @@ Clara's Move Animations List
 49 Aqua Cutter				(Attack Move, Water Type)
 50 Night Slash				(Attack Move, Dark Type)
 51 Slash					(Attack Move, Normal Type)
+52 Revelation Dance 		(Attack Move, Normal Type)

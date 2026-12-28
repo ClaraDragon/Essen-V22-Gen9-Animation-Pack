@@ -68,6 +68,9 @@ Hazy Crazy's Move Animations List
 64 Bone Club				(Attack Move, Ground Type)
 65 Endure					(Status Move, Normal Type)
 66 Autotomize				(Status Move, Steel Type)
+67 Psych Up					(Status Move, Normal Type)
+68 Destiny Bond 			(Status Move, Ghost Type)
+69 Power Trick				(Status Move, Psychic Type)
 
 Clara's Move Animations List (Resource Contributor/Essen V22 Animation Pack Plugin Creator)
 
@@ -122,6 +125,7 @@ Clara's Move Animations List (Resource Contributor/Essen V22 Animation Pack Plug
 49 Aqua Cutter				(Attack Move, Water Type)
 50 Night Slash				(Attack Move, Dark Type)
 51 Slash					(Attack Move, Normal Type)
+52 Revelation Dance 		(Attack Move, Normal Type)
 
 Pending... (Resource Role/Contributor)
 

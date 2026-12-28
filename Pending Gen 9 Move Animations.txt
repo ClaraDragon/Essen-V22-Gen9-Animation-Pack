@@ -285,7 +285,6 @@ Canon Ghost Type Moves
 Astral Barrage
 Bitter Malice
 Curse
-Destiny Bond
 Hex
 Infernal Parade
 Last Respects
@@ -498,7 +497,6 @@ Play Nice
 Population Bomb
 Power Shift
 Present
-Psych Up
 Pulverizing Pancake
 Rage
 Raging Bull
@@ -511,7 +509,6 @@ Refresh
 Relic Song
 Retaliate
 Return
-Revelation Dance
 Revival Blessing
 Rock Climb
 Round
@@ -636,7 +633,6 @@ Mystical Power
 Photon Geyser
 Power Split
 Power Swap
-Power Trick
 Prismatic Laser
 Psyblade
 Psychic
