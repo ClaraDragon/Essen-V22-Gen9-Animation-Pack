@@ -1,0 +1,64 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,MAGNETRISE]
+Name = V22 Animation Pack
+NoTarget = true
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<User>
+    SetY = 5,0
+    MoveY = 5,9,-64,EaseOut
+    MoveY = 14,10,0
+    MoveY = 24,4,-32,EaseOut
+    MoveY = 28,5,0
+<Magnet Energy>
+    Focus = User
+    Graphic = glows
+    InitialAngle = AlwaysParticleToFocus
+    Emitter = Polar
+    EmitterRate = 10
+    EmitterIntensity = 10
+    SetY = 0,-16
+    SetZoomX = 0,30
+    SetZoomY = 0,30
+    SetVisible = 0,true
+    SetOpacity = 0,255
+    SetColor = 0,FFFF86FF
+    SetFrame = 0,1
+    MoveZoomX = 0,3,80
+    MoveZoomY = 0,3,80
+    MoveOpacity = 0,6,255
+    MoveZoomX = 3,3,30
+    MoveZoomY = 3,3,30
+    MoveOpacity = 6,6,0
+    SetEmitting = 0,true
+    SetEmitting = 21,false
+    SetEmitDirectionRange = 0,180
+    SetEmitPeriodX = 0,80
+    SetRadiusX = 0,100
+<Rising Elevation>
+    Focus = User
+    Graphic = glow 1
+    InitialAngle = None
+    Emitter = Straight
+    EmitterRate = 26
+    EmitterIntensity = 2
+    SetZoomX = 10,30
+    SetZoomY = 10,30
+    SetVisible = 10,true
+    SetOpacity = 10,0
+    SetColor = 10,FFFF86FF
+    MoveOpacity = 10,2,255
+    MoveZoomX = 10,6,50
+    MoveZoomY = 10,6,50
+    MoveOpacity = 12,14,255
+    SetY = 16,0
+    MoveY = 16,10,-96
+    MoveOpacity = 26,2,0
+    SetEmitting = 10,true
+    SetEmitting = 15,false
+    SetSpawnXRange = 10,100
+    SetEmitSpeed = 10,170
+    SetEmitDirection = 10,90
+<SE>
+    Play = 0,Electric/Magnet Rise

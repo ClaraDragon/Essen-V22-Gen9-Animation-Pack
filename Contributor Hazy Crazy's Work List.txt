@@ -73,3 +73,4 @@ Hazy Crazy's Move Animations List
 69 Power Trick				(Status Move, Psychic Type)
 70 Embargo					(Status Move, Dark Type)
 71 Worry Seed				(Status Move, Grass Type)
+72 Magnet Rise 				(Status Move, Electric Type)

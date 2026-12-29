@@ -104,7 +104,6 @@ Electroweb
 Fusion Bolt
 Gigavolt Havoc
 Ion Deluge
-Magnet Rise
 Magnetic Flux
 Max Lightning
 Nuzzle

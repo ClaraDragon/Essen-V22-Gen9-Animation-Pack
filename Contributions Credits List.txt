@@ -73,6 +73,7 @@ Hazy Crazy's Move Animations List
 69 Power Trick				(Status Move, Psychic Type)
 70 Embargo					(Status Move, Dark Type)
 71 Worry Seed				(Status Move, Grass Type)
+72 Magnet Rise 				(Status Move, Electric Type)
 
 Clara's Move Animations List (Resource Contributor/Essen V22 Animation Pack Plugin Creator)
 
