@@ -1,0 +1,119 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,WORRYSEED]
+Name = V22 Animation Pack
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<User>
+<Seed>
+    Focus = UserAndTarget
+    Graphic = seed
+    InitialAngle = None
+    SetX = 0,0
+    SetY = 0,0
+    SetZoomX = 0,50
+    SetZoomY = 0,50
+    SetVisible = 0,true
+    SetColor = 0,DBBB7337
+    SetTone = 0,+5F+48+23+FF
+    SetInvertColor = 0,false
+    MoveX = 0,5,95
+    MoveY = 0,5,-321
+    MoveX = 5,6,201
+    MoveY = 5,6,-202
+    SetVisible = 10,false
+<Worry Smoke>
+    Focus = Target
+    Graphic = cloud 1
+    InitialAngle = None
+    Emitter = Projectile
+    EmitterRate = 10
+    EmitterIntensity = 2
+    SetZoomX = 9,40
+    SetZoomY = 9,40
+    SetVisible = 9,true
+    SetColor = 9,FFFFFF7D
+    MoveZoomX = 9,3,100
+    MoveZoomY = 9,3,100
+    MoveZoomX = 12,4,0
+    MoveZoomY = 12,4,0
+    SetEmitting = 9,true
+    SetEmitting = 17,false
+    SetSpawnXRange = 9,50
+    SetSpawnYRange = 9,50
+    SetEmitSpeed = 9,50
+    SetEmitSpeedRange = 9,50
+    SetEmitDirection = 9,90
+    SetEmitDirectionRange = 9,15
+    SetEmitGravity = 9,0
+<Target>
+    SetX = 9,0
+    MoveX = 9,1,5
+    MoveX = 10,1,0
+    MoveX = 11,1,-5
+    MoveX = 12,1,0
+    MoveX = 13,1,5
+    MoveX = 14,1,0
+    MoveX = 15,1,-5
+    MoveX = 16,1,0
+<SE>
+    Play = 0,Grass/Worry Seed
+#-------------------------------
+[OppMove,WORRYSEED]
+Name = V22 Animation Pack
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<User>
+<Seed>
+    Focus = UserAndTarget
+    Graphic = seed
+    InitialAngle = None
+    SetX = 0,0
+    SetY = 0,0
+    SetZoomX = 0,50
+    SetZoomY = 0,50
+    SetVisible = 0,true
+    SetColor = 0,DBBB7337
+    SetTone = 0,+5F+48+23+FF
+    SetInvertColor = 0,false
+    MoveX = 0,5,163
+    MoveY = 0,5,10
+    MoveX = 5,5,198
+    MoveY = 5,5,-200
+    SetVisible = 10,false
+<Worry Smoke>
+    Focus = Target
+    Graphic = cloud 1
+    InitialAngle = None
+    Emitter = Projectile
+    EmitterRate = 10
+    EmitterIntensity = 2
+    SetZoomX = 9,40
+    SetZoomY = 9,40
+    SetVisible = 9,true
+    SetColor = 9,FFFFFF7D
+    MoveZoomX = 9,3,100
+    MoveZoomY = 9,3,100
+    MoveZoomX = 12,4,0
+    MoveZoomY = 12,4,0
+    SetEmitting = 9,true
+    SetEmitting = 17,false
+    SetSpawnXRange = 9,50
+    SetSpawnYRange = 9,50
+    SetEmitSpeed = 9,50
+    SetEmitSpeedRange = 9,50
+    SetEmitDirection = 9,90
+    SetEmitDirectionRange = 9,15
+    SetEmitGravity = 9,0
+<Target>
+    SetX = 9,0
+    MoveX = 9,1,5
+    MoveX = 10,1,0
+    MoveX = 11,1,-5
+    MoveX = 12,1,0
+    MoveX = 13,1,5
+    MoveX = 14,1,0
+    MoveX = 15,1,-5
+    MoveX = 16,1,0
+<SE>
+    Play = 0,Grass/Worry Seed
