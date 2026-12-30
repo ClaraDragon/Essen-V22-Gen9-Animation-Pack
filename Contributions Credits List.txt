@@ -132,6 +132,10 @@ Clara's Move Animations List (Resource Contributor/Essen V22 Animation Pack Plug
 51 Slash					(Attack Move, Normal Type)
 52 Revelation Dance 		(Attack Move, Normal Type)
 53 Powder 					(Status Move, Bug Type)
+54 Crunch					(Attack Move, Dark Type)
+55 Play Rough 				(Attack Move, Fairy Type)
+56 Scald					(Attack Move, Water Type)
+
 
 Pending... (Resource Role/Contributor)
 
