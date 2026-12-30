@@ -3,7 +3,6 @@ Canon Bug Type Moves
 Attack Order
 Defend Order 
 Heal Order 
-Infestation
 Max Flutterfly
 Pollen Puff
 Savage Spin-Out 
