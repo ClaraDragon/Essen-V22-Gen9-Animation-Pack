@@ -76,3 +76,4 @@ Hazy Crazy's Move Animations List
 72 Magnet Rise 				(Status Move, Electric Type)
 73 Gyro Ball				(Attack Move, Steel Type)
 74 Vise Grip				(Attack Move, Normal Type)
+75 Rage Powder				(Status Move, Bug Type)

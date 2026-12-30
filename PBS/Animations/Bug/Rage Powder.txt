@@ -1,0 +1,74 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,RAGEPOWDER]
+Name = V22 Animation Pack
+NoTarget = true
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<User>
+    SetX = 0,0
+    MoveX = 0,26,0
+    SetZoomX = 12,100
+    SetZoomY = 12,100
+    SetColor = 12,F5353C96
+    MoveZoomX = 12,1,105
+    MoveZoomY = 12,1,95
+    MoveColor = 12,17,F5353C00
+    MoveZoomX = 13,1,100
+    MoveZoomY = 13,1,100
+    MoveZoomX = 14,2,105
+    MoveZoomY = 14,2,95
+    MoveZoomX = 16,1,100
+    MoveZoomY = 16,1,100
+    MoveZoomX = 17,2,105
+    MoveZoomY = 17,2,95
+    MoveZoomX = 19,1,100
+    MoveZoomY = 19,1,100
+    MoveZoomX = 20,1,105
+    MoveZoomY = 20,1,95
+    MoveZoomX = 21,1,100
+    MoveZoomY = 21,1,100
+    MoveZoomX = 22,2,105
+    MoveZoomY = 22,2,95
+    MoveZoomX = 24,1,100
+    MoveZoomY = 24,1,100
+    MoveZoomX = 25,2,105
+    MoveZoomY = 25,2,95
+    MoveZoomX = 27,1,100
+    MoveZoomY = 27,1,100
+<Powder>
+    Focus = User
+    Graphic = glow 2
+    InitialAngle = AlwaysParticleToFocus
+    RandomInvertAngle = true
+    RandomInvertFlip = true
+    Emitter = Projectile
+    EmitterRate = 35
+    EmitterIntensity = 5
+    SetZoomX = 0,40
+    SetZoomY = 0,40
+    SetVisible = 0,true
+    SetColor = 0,F5353CFF
+    MoveColor = 0,15,FF1C3CCD
+    MoveZoomX = 0,16,4
+    MoveZoomY = 0,16,4
+    SetOpacity = 13,170
+    MoveOpacity = 13,3,0
+    SetEmitting = 0,true
+    SetEmitting = 14,false
+    SetSpawnX = 0,-64
+    SetSpawnY = 0,-80
+    SetEmitSpeed = 0,50
+    SetEmitSpeedRange = 0,40
+    SetEmitDirection = 0,0
+    SetEmitDirectionRange = 0,180
+    SetEmitGravity = 0,350
+    MoveSpawnX = 0,4,0,EaseIn
+    MoveSpawnY = 0,5,-90,EaseIn
+    MoveSpawnX = 4,4,64
+    MoveSpawnY = 5,6,-70
+    MoveSpawnX = 8,4,0
+    MoveSpawnY = 11,5,-80,EaseOut
+    MoveSpawnX = 12,4,-64,EaseOut
+<SE>
+    Play = 0,Bug/Rage Powder

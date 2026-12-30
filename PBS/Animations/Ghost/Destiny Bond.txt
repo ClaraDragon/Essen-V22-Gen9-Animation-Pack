@@ -97,22 +97,14 @@ Credit = Hazy Crazy
     MoveColor = 50,5,8030C5FF
     MoveColor = 55,5,ED8DF0FF
     MoveOpacity = 60,7,0
-<Bonded Destiny Background>
-    Focus = Background
-    Graphic = Screens/NightmareB2W2
-    InitialAngle = None
-    SetVisible = 5,true
-    SetVisible = 60,false
-<Transition>
+<New particle>
     Focus = Background
     Graphic = Screens/black
     InitialAngle = None
     SetVisible = 0,true
     SetOpacity = 0,0
-    MoveOpacity = 0,5,255
-    MoveOpacity = 5,5,0
-    MoveOpacity = 10,45,1
-    MoveOpacity = 55,5,255
-    MoveOpacity = 60,7,6
+    MoveOpacity = 0,5,175
+    MoveOpacity = 5,57,175
+    MoveOpacity = 62,5,0
 <SE>
     Play = 0,Ghost/Destiny Bond
