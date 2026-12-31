@@ -4,7 +4,6 @@ Attack Order
 Defend Order 
 Heal Order 
 Max Flutterfly
-Pollen Puff
 Savage Spin-Out 
 Signal Beam 
 Silk Trap 
