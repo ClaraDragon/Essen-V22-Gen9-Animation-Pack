@@ -227,7 +227,6 @@ Flame Wheel
 Flare Blitz
 Fusion Flare
 Heat Crash
-Heat Wave
 Inferno
 Inferno Overdrive
 Lava Plume

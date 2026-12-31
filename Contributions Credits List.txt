@@ -80,6 +80,7 @@ Hazy Crazy's Move Animations List
 76 Infestation				(Attack Move, Bug Type)
 77 Pollen Puff				(Attack Move, Bug Type)
 78 Signal Beam 				(Attack Move, Bug Type)
+79 Heat Wave				(Attack Move, Fire Type)
 
 Clara's Move Animations List (Resource Contributor/Essen V22 Animation Pack Plugin Creator)
 

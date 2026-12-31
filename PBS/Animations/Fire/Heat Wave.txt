@@ -1,0 +1,168 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,HEATWAVE]
+Name = V22 Animation Pack
+NoUser = true
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<Background>
+    Focus = Midground
+    Graphic = Screens/black
+    InitialAngle = None
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    SetColor = 0,DD4242FF
+    MoveOpacity = 0,8,125
+    MoveColor = 0,8,DD8642FF
+    MoveColor = 8,8,DD4242FF
+    MoveOpacity = 8,16,125
+    MoveColor = 16,8,DD8442FF
+    MoveOpacity = 24,8,0
+    MoveColor = 24,8,DD4242FF
+<Target>
+    SetX = 0,0
+    SetColor = 0,FFFFFF00
+    MoveX = 0,1,10
+    MoveColor = 0,8,FF64009B
+    MoveX = 1,1,0
+    MoveX = 2,1,-10
+    MoveX = 3,1,0
+    MoveX = 4,1,10
+    MoveX = 5,1,0
+    MoveX = 6,1,-10
+    MoveX = 7,1,0
+    MoveX = 8,1,0
+    MoveColor = 8,8,FF32009B
+    MoveX = 9,1,-10
+    MoveX = 10,1,0
+    MoveX = 11,2,20
+    MoveX = 13,16,20
+    MoveColor = 16,8,FF64009B
+    MoveColor = 24,8,FF640000
+    MoveX = 29,3,0
+<Wind>
+    Focus = Background
+    Graphic = wind
+    InitialAngle = None
+    SetX = 0,0
+    SetZoomX = 0,1000
+    SetZoomY = 0,300
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    MoveOpacity = 0,10,255
+    MoveX = 0,32,1250
+    MoveOpacity = 10,14,255
+    MoveOpacity = 24,8,0
+<SE>
+    Play = 0,Fire/Heat Wave
+#-------------------------------
+[OppMove,OMINOUSWIND]
+Name = V22 Animation Pack
+NoUser = true
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<Background>
+    Focus = Midground
+    Graphic = Screens/black
+    InitialAngle = None
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    SetColor = 0,46146EFF
+    MoveOpacity = 0,8,155
+    MoveOpacity = 8,16,155
+    MoveOpacity = 24,8,0
+<Target>
+    SetColor = 0,46146E00
+    MoveColor = 0,9,46146E9B
+    SetX = 9,0
+    MoveX = 9,1,-10
+    MoveColor = 9,13,46146E9B
+    MoveX = 10,1,0
+    MoveX = 11,1,10
+    MoveX = 12,1,0
+    MoveX = 13,1,-10
+    MoveX = 14,1,0
+    MoveX = 15,1,10
+    MoveX = 16,1,0
+    MoveX = 17,1,-10
+    MoveX = 18,1,0
+    MoveX = 19,1,10
+    MoveX = 20,1,0
+    MoveX = 21,1,-10
+    MoveX = 22,1,0
+    MoveColor = 22,10,46146E00
+    MoveX = 23,1,10
+    MoveX = 24,1,0
+<Wind>
+    Focus = Background
+    Graphic = wind
+    InitialAngle = None
+    SetX = 0,0
+    SetZoomX = 0,1000
+    SetZoomY = 0,300
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    MoveOpacity = 0,10,255
+    MoveX = 0,32,-765
+    MoveOpacity = 10,14,255
+    MoveOpacity = 24,8,0
+<SE>
+    Play = 0,Fire/Heat Wave
+#-------------------------------
+[OppMove,HEATWAVE]
+Name = V22 Animation Pack
+NoUser = true
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<Background>
+    Focus = Midground
+    Graphic = Screens/black
+    InitialAngle = None
+    SetX = 0,0
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    SetColor = 0,DD4242FF
+    MoveOpacity = 0,8,125
+    MoveColor = 0,8,DD8642FF
+    MoveColor = 8,8,DD4242FF
+    MoveOpacity = 8,16,125
+    MoveColor = 16,8,DD8442FF
+    MoveOpacity = 24,8,0
+    MoveColor = 24,8,DD4242FF
+<Target>
+    SetX = 0,0
+    SetColor = 0,FFFFFF00
+    MoveX = 0,1,10
+    MoveColor = 0,8,FF64009B
+    MoveX = 1,1,0
+    MoveX = 2,1,-10
+    MoveX = 3,1,0
+    MoveX = 4,1,10
+    MoveX = 5,1,0
+    MoveX = 6,1,-10
+    MoveX = 7,1,0
+    MoveX = 8,1,0
+    MoveColor = 8,8,FF32009B
+    MoveX = 9,1,-10
+    MoveX = 10,1,0
+    MoveX = 11,2,-20
+    MoveX = 13,16,-20
+    MoveColor = 16,8,FF64009B
+    MoveColor = 24,8,FF640000
+    MoveX = 29,3,0
+<Wind>
+    Focus = Background
+    Graphic = wind
+    InitialAngle = None
+    SetX = 0,0
+    SetZoomX = 0,1000
+    SetZoomY = 0,300
+    SetFlip = 0,false
+    SetVisible = 0,true
+    SetOpacity = 0,0
+    MoveOpacity = 0,10,255
+    MoveX = 0,32,-765
+    MoveOpacity = 10,14,255
+    MoveOpacity = 24,8,0
+<SE>
+    Play = 0,Fire/Heat Wave
