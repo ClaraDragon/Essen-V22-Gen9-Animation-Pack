@@ -79,3 +79,4 @@ Hazy Crazy's Move Animations List
 75 Rage Powder				(Status Move, Bug Type)
 76 Infestation				(Attack Move, Bug Type)
 77 Pollen Puff				(Attack Move, Bug Type)
+78 Signal Beam 				(Attack Move, Bug Type)
