@@ -82,6 +82,7 @@ Hazy Crazy's Move Animations List
 78 Signal Beam 				(Attack Move, Bug Type)
 79 Heat Wave				(Attack Move, Fire Type)
 80 U-Turn					(Attack Move, Bug Type)
+81 Horn Attack 				(Attack Move, Normal Type)
 
 Clara's Move Animations List (Resource Contributor/Essen V22 Animation Pack Plugin Creator)
 
