@@ -81,3 +81,4 @@ Hazy Crazy's Move Animations List
 77 Pollen Puff				(Attack Move, Bug Type)
 78 Signal Beam 				(Attack Move, Bug Type)
 79 Heat Wave				(Attack Move, Fire Type)
+80 U-Turn					(Attack Move, Bug Type)
