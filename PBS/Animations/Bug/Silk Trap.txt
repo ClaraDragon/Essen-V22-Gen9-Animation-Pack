@@ -1,0 +1,55 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,SILKTRAP]
+Name = V22 Animation Pack
+NoTarget = true
+Credit = Hazy Crazy
+<User>
+    SetZoomX = 0,100
+    SetZoomY = 0,100
+    MoveZoomX = 0,5,110
+    MoveZoomY = 0,5,120
+    MoveZoomX = 5,5,100
+    MoveZoomY = 5,5,100
+    MoveZoomX = 10,5,90
+    MoveZoomY = 10,5,120
+    MoveZoomX = 15,5,100
+    MoveZoomY = 15,5,100
+<Circle Wibbly Blue>
+    Focus = User
+    Graphic = circle wibbly 1
+    InitialAngle = None
+    SetZoomX = 2,80
+    SetZoomY = 2,80
+    SetAngle = 2,0
+    SetVisible = 2,true
+    MoveZoomX = 2,8,160
+    MoveZoomY = 2,8,160
+    MoveAngle = 2,18,360
+    SetOpacity = 6,255
+    MoveOpacity = 6,8,255
+    MoveZoomX = 10,8,60
+    MoveZoomY = 10,8,60
+    MoveOpacity = 14,4,0
+<Circle Glow>
+    Focus = User
+    Graphic = web
+    InitialAngle = None
+    SetX = 3,1
+    SetZoomX = 3,25
+    SetZoomY = 3,25
+    SetVisible = 3,true
+    MoveZoomX = 3,5,150
+    MoveZoomY = 3,5,150
+    MoveX = 3,6,2
+    MoveZoomX = 8,7,100
+    MoveZoomY = 8,7,100
+    MoveX = 9,6,3
+    SetOpacity = 15,255
+    MoveX = 15,5,4
+    MoveZoomX = 15,5,0
+    MoveZoomY = 15,5,0
+    MoveOpacity = 15,5,0
+<SE>
+    Play = 0,Psychic/Power Trick
+    Play = 5,Bug/Spider Web
