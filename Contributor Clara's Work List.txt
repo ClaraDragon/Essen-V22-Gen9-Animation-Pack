@@ -58,3 +58,8 @@ Clara's Move Animations List
 54 Crunch					(Attack Move, Dark Type)
 55 Play Rough 				(Attack Move, Fairy Type)
 56 Scald					(Attack Move, Water Type)
+57 Attack Order				(Attack Move, Bug Type)
+58 Defend Order 			(Status Move, Bug Type)
+59 Heal Order 				(Status Move, Bug Type)
+60 Silk Trap 				(Status Move, Bug Type)
+61 Spider Web				(Status Move, Bug Type)

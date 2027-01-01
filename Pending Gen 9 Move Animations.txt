@@ -1,19 +1,14 @@
 Canon Bug Type Moves 
 
-Attack Order
-Defend Order 
-Heal Order 
-Max Flutterfly
-Savage Spin-Out 
-Silk Trap 
-Spider Web 
+As of the 2nd January 2027, all non Battle Gimmick Bug Type Moves are animated. 
+Work can begin on the Bug Type Animation Pack!
+Battle Gimmick Move Animations will be their own dedicated Animation Packs.
 
 Canon Dark Type Moves 
 
 Assurance
 Baddy Bad 
 Beat Up
-Black Hole Eclipse
 Brutal Swing
 Ceaseless Edge
 Comeuppance
@@ -29,8 +24,6 @@ Hyperspace Fury
 Jaw Lock
 Kowtow Cleave
 Lash Out
-Malicious Moonsault
-Max Darkness
 Nasty Plot
 Obstruct
 Parting Shot
@@ -55,9 +48,7 @@ Canon Dragon Type Moves
 Breaking Swipe
 Clanging Scales
 Clangorous Soul
-Clangorous Soulblaze
 Core Enforcer
-Devastating Drake
 Draco Meteor
 Dragon Cheer
 Dragon Dance
@@ -70,7 +61,6 @@ Dragon Tail
 Dynamax Cannon
 Eternabeam
 Glaive Rush
-Max Wyrmwind
 Nihil Light
 Order Up
 Roar of Time
@@ -80,12 +70,10 @@ Twister
 
 Canon Electric Type Moves 
 
-10,000,000 Volt Thunderbolt
 Aura Wheel
 Bolt Beak
 Bolt Strike
 Buzzy Buzz
-Catastropika
 Charge Beam
 Discharge
 Double Shock
@@ -97,10 +85,8 @@ Electro Drift
 Electro Shot
 Electroweb
 Fusion Bolt
-Gigavolt Havoc
 Ion Deluge
 Magnetic Flux
-Max Lightning
 Nuzzle
 Overdrive
 Parabolic Charge
@@ -109,7 +95,6 @@ Plasma Fists
 Rising Voltage
 Shock Wave
 Spark
-Stoked Sparksurfer
 Supercell Slam
 Thunder
 Thunder Cage
@@ -139,11 +124,8 @@ Fleur Cannon
 Floral Healing
 Flower Shield
 Geomancy
-Guardian of Alola
-Let's Snuggle Forever
 Light of Ruin
 Magical Torque
-Max Starfall
 Misty Explosion
 Misty Terrain
 Moonblast
@@ -152,11 +134,9 @@ Sparkly Swirl
 Spirit Break
 Springtide Storm
 Strange Steam
-Twinkle Tackle
 
 Canon Fighting Type Moves 
 
-All-Out Pummeling
 Arm Thrust
 Axe Kick
 Brick Break
@@ -178,7 +158,6 @@ Jump Kick
 Low Kick
 Low Sweep
 Mat Block
-Max Knuckle
 Meteor Assault
 No Retreat
 Octolock
@@ -227,10 +206,8 @@ Flare Blitz
 Fusion Flare
 Heat Crash
 Inferno
-Inferno Overdrive
 Lava Plume
 Magma Storm
-Max Flare
 Mind Blown
 Mystical Fire
 Overheat
@@ -262,13 +239,11 @@ Dual Wingbeat
 Feather Dance
 Floaty Fall
 Hurricane
-Max Airstream
 Mirror Move
 Oblivion Wing
 Pluck 
 Sky Attack
 Sky Drop
-Supersonic Skystrike
 
 Canon Ghost Type Moves
 
@@ -278,10 +253,7 @@ Curse
 Hex
 Infernal Parade
 Last Respects
-Max Phantasm
-Menacing Moonraze Maelstrom
 Moongeist Beam
-Never-Ending Nightmare
 Nightmare
 Phantom Force
 Poltergeist
@@ -290,8 +262,6 @@ Shadow Bone
 Shadow Force
 Shadow Punch
 Shadow Sneak
-Sinister Arrow Raid
-Soul-Stealing 7-Star Strike
 Spectral Thief
 Spirit Shackle
 Spite
@@ -301,7 +271,6 @@ Canon Grass Type Moves
 
 Apple Acid
 Aromatherapy
-Bloom Doom
 Branch Poke
 Bullet Seed
 Chloroblast
@@ -327,7 +296,6 @@ Leafage
 Leech Seed
 Magical Leaf
 Matcha Gotcha
-Max Overgrowth
 Needle Arm
 Petal Blizzard
 Petal Dance
@@ -357,7 +325,6 @@ Headlong Rush
 High Horsepower
 Land's Wrath
 Magnitude
-Max Quake
 Mud Bomb
 Mud Shot
 Precipice Blades
@@ -367,7 +334,6 @@ Sandsear Storm
 Scorching Sands
 Shore Up
 Stomping Tantrum
-Tectonic Rage
 Thousand Arrows
 Thousand Waves
 
@@ -391,11 +357,9 @@ Ice Hammer
 Ice Spinner
 Icicle Crash
 Icicle Spear
-Max Hailstorm
 Mountain Gale
 Powder Snow
 Sheer Cold
-Subzero Slammer
 Triple Axel
 
 Canon Normal Type Moves 
@@ -409,7 +373,6 @@ Bide
 Block
 Blood Moon
 Boomburst
-Breakneck Blitz
 Camouflage
 Captivate
 Celebrate
@@ -434,7 +397,6 @@ Encore
 Endeavor
 Entrainment
 Explosion
-Extreme Evoboost
 Facade
 False Swipe
 Feint
@@ -462,8 +424,6 @@ Last Resort
 Lock-On
 Lovely Kiss
 Lucky Chant
-Max Guard
-Max Strike
 Me First
 Mega Kick
 Mega Punch
@@ -485,7 +445,6 @@ Play Nice
 Population Bomb
 Power Shift
 Present
-Pulverizing Pancake
 Rage
 Raging Bull
 Rapid Spin
@@ -553,7 +512,6 @@ Yawn
 Canon Poison Type Moves 
 
 Acid
-Acid Downpour
 Acid Spray
 Baneful Bunker
 Barb Barrage
@@ -565,7 +523,6 @@ Dire Claw
 Gastro Acid
 Gunk Shot
 Malignant Chain
-Max Ooze
 Mortal Spin
 Noxious Torque
 Poison Fang
@@ -590,7 +547,6 @@ Esper Wing
 Expanding Force
 Freezing Glare
 Future Sight
-Genesis Supernova
 Glitzy Glow
 Gravity
 Guard Split
@@ -604,7 +560,6 @@ Imprison
 Instruct
 Kinesis
 Light Screen
-Light That Burns the Sky
 Lumina Crash
 Lunar Blessing
 Lunar Dance
@@ -612,7 +567,6 @@ Luster Purge
 Magic Coat
 Magic Powder
 Magic Room
-Max Mindstorm
 Miracle Eye
 Mirror Coat
 Mist Ball
@@ -636,7 +590,6 @@ Psywave
 Reflect
 Rest
 Role Play
-Shattered Psyche
 Skill Swap
 Speed Swap
 Stored Power
@@ -655,7 +608,6 @@ Ancient Power
 Continental Crush
 Diamond Storm
 Head Smash
-Max Rockfall
 Meteor Beam
 Mighty Cleave
 Rock Blast
@@ -664,7 +616,6 @@ Rock Wrecker
 Rollout
 Salt Cure
 Smack Down
-Splintered Stormshards
 Stealth Rock
 Stone Axe
 Stone Edge
@@ -690,11 +641,9 @@ Iron Tail
 King's Shield
 Magnet Bomb
 Make It Rain
-Max Steelspike
 Metal Burst
 Metal Claw
 Meteor Mash
-Searing Sunraze Smash
 Shelter
 Shift Gear
 Smart Strike
@@ -719,10 +668,7 @@ Flip Turn
 Hydro Cannon
 Hydro Pump
 Hydro Steam
-Hydro Vortex
 Jet Punch
-Max Geyser
-Oceanic Operetta
 Octazooka
 Origin Pulse
 Razor Shell
@@ -738,6 +684,65 @@ Water Sport
 Water Spout
 Wave Crash
 Whirlpool
+
+Canon Z-Moves
+
+10,000,000 Volt Thunderbolt
+Acid Downpour
+All-Out Pummeling
+Black Hole Eclipse 
+Bloom Doom 
+Breakneck Blitz
+Catastropika 
+Clangorous Soulblaze
+Continental Crash
+Devastating Drake
+Extreme Evoboost 
+Genesis Supernova 
+Gigavolt Havoc
+Guardian of Alola
+Hydro Vortex
+Inferno Overdrive
+Let's Snuggle Forever
+Light That Burns the Sky 
+Malicious Moonsault 
+Menacing Moonraze Maelstrom
+Never-Ending Nightmare
+Oceanic Operetta
+Pulverizing Pancake 
+Savage Spin-Out
+Searing Sunraze Smash 
+Shattered Psyche
+Sinister Arrow Raid 
+Soul-Stealing 7-Star Strike
+Splintered Stormshards
+Stoked Sparksurfer 
+Subzero Slammer
+Supersonic Skystrike
+Tectonic Rage
+Twinkle Tackle
+
+Canon Dynamax Moves 
+
+Max Strike
+Max Knuckle
+Max Airstream
+Max Ooze
+Max Quake
+Max Rockfall
+Max Flutterfly
+Max Phantasm
+Max Steelspike
+Max Flare 
+Max Geyser
+Max Overgrowth
+Max Lightning
+Max Mindstorm
+Max Hailstorm
+Max Wyrmwind
+Max Darkness
+Max Starfall
+Max Guard
 
 Canon G-Max Moves
 
