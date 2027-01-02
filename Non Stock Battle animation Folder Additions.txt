@@ -1,0 +1,21 @@
+This lists what Graphics are not part of stock V22 Essentials.
+Vital for when the time arrives to assemble a Move Type Animation Pack
+
+Masks
+
+shadow (Used for Shadow Move Animations)
+
+Screens
+
+DynamicPunchB2W2 (Attack Move, Fighting Type)
+MegahornHGSS (Attack Move, Bug Type)
+NightmareB2W2 (Status Move, Ghost Type)
+rays.png (Takes up less space than rays.bmp)
+
+Battle animations
+
+bubble pop (Required for Aqua Cutter, Bubble Beam, Water Type)
+circle small (Required for Attack Order, Bug Type)
+exclamation (Required for First Impression, Bug Type)
+megaevolution (Required for the Mega Evolution Form Changing Animation)
+slash 2 (Required for Crush Claw, Normal Type)
