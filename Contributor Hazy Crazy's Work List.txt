@@ -83,3 +83,4 @@ Hazy Crazy's Move Animations List
 79 Heat Wave				(Attack Move, Fire Type)
 80 U-Turn					(Attack Move, Bug Type)
 81 Horn Attack 				(Attack Move, Normal Type)
+82 Spike Cannon				(Attack Move, Normal Type)

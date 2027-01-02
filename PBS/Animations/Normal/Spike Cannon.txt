@@ -1,0 +1,144 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[Move,SPIKECANNON]
+Name = V22 Animation Pack
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<User>
+    SetX = 0,0
+    MoveX = 0,2,-20
+    MoveX = 2,2,-20
+    MoveX = 4,2,0
+<Launched Spikes>
+    Focus = UserAndTarget
+    Graphic = horn 1
+    InitialAngle = None
+    Emitter = NoMovement
+    EmitterRate = 10
+    SetX = 6,80
+    SetY = 6,-30
+    SetZoomX = 6,80
+    SetZoomY = 6,80
+    SetAngle = 6,300
+    SetVisible = 6,true
+    SetColor = 6,7850F069
+    MoveX = 6,6,340
+    MoveY = 6,6,-335
+    SetEmitting = 6,true
+    SetEmitting = 19,false
+    SetSpawnYRange = 6,64
+<Target>
+    SetX = 10,0
+    MoveX = 10,1,5
+    MoveX = 11,1,0
+    MoveX = 12,1,-5
+    MoveX = 13,1,0
+    MoveX = 14,1,5
+    MoveX = 15,1,0
+    MoveX = 16,1,-5
+    MoveX = 17,1,0
+    MoveX = 18,1,5
+    MoveX = 19,1,0
+    MoveX = 20,1,-5
+    MoveX = 21,1,0
+    MoveX = 22,1,5
+    MoveX = 23,1,0
+    MoveX = 24,1,-5
+    MoveX = 25,1,0
+<Hit 1>
+    Focus = Target
+    Graphic = hit
+    InitialAngle = None
+    SetY = 10,32
+    SetZoomX = 10,60
+    SetZoomY = 10,60
+    SetVisible = 10,true
+    MoveZoomX = 10,4,120
+    MoveZoomY = 10,4,120
+    SetOpacity = 12,255
+    MoveOpacity = 12,3,0
+<Hit 2>
+    Focus = Target
+    Graphic = hit
+    InitialAngle = None
+    SetZoomX = 15,60
+    SetZoomY = 15,60
+    SetVisible = 15,true
+    MoveZoomX = 15,4,150
+    MoveZoomY = 15,4,150
+    SetOpacity = 17,255
+    MoveOpacity = 17,3,0
+<SE>
+    Play = 0,Normal/Spike Cannon
+#-------------------------------
+[OppMove,SPIKECANNON]
+Name = V22 Animation Pack
+HidesDataBoxes = true
+Credit = Hazy Crazy
+<User>
+    SetX = 0,0
+    MoveX = 0,2,20
+    MoveX = 2,2,20
+    MoveX = 4,2,0
+<Launched Spikes>
+    Focus = UserAndTarget
+    Graphic = horn 1
+    InitialAngle = None
+    Emitter = NoMovement
+    EmitterRate = 10
+    SetX = 6,80
+    SetY = 6,-30
+    SetZoomX = 6,80
+    SetZoomY = 6,80
+    SetAngle = 6,131
+    SetVisible = 6,true
+    SetColor = 6,7850F069
+    MoveX = 6,6,340
+    MoveY = 6,6,-335
+    SetEmitting = 6,true
+    SetEmitting = 19,false
+    SetSpawnYRange = 6,64
+<Target>
+    SetX = 10,0
+    MoveX = 10,1,5
+    MoveX = 11,1,0
+    MoveX = 12,1,-5
+    MoveX = 13,1,0
+    MoveX = 14,1,5
+    MoveX = 15,1,0
+    MoveX = 16,1,-5
+    MoveX = 17,1,0
+    MoveX = 18,1,5
+    MoveX = 19,1,0
+    MoveX = 20,1,-5
+    MoveX = 21,1,0
+    MoveX = 22,1,5
+    MoveX = 23,1,0
+    MoveX = 24,1,-5
+    MoveX = 25,1,0
+<Hit 1>
+    Focus = Target
+    Graphic = hit
+    InitialAngle = None
+    SetY = 10,0
+    SetZoomX = 10,60
+    SetZoomY = 10,60
+    SetVisible = 10,true
+    MoveZoomX = 10,4,120
+    MoveZoomY = 10,4,120
+    SetOpacity = 12,255
+    MoveOpacity = 12,3,0
+<Hit 2>
+    Focus = Target
+    Graphic = hit
+    InitialAngle = None
+    SetY = 15,-32
+    SetZoomX = 15,60
+    SetZoomY = 15,60
+    SetVisible = 15,true
+    MoveZoomX = 15,4,150
+    MoveZoomY = 15,4,150
+    SetOpacity = 17,255
+    MoveOpacity = 17,3,0
+<SE>
+    Play = 0,Normal/Spike Cannon
